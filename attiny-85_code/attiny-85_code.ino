@@ -145,8 +145,9 @@ void transition() {
       data = ((data << 1) | (data >> 6)) & 0x7F;
       for (uint8_t j = 0; j < 4; j++) {
         writeShiftRegister(data, j);
-        delayMicroseconds(1);
+        delay(1);
       }
+      writeShiftRegister(0, 3);   // blank digit 3 so it doesn't stay lit during the wait
       delay(refreshDelay);
     }
   }
