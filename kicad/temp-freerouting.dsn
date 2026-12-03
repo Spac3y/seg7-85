@@ -21,37 +21,37 @@
       )
     )
     (boundary
-      (path pcb 0  175975 -67680.5  176115 -67688.4  176255 -67704.1  176393 -67727.6
-            176530 -67758.8  176664 -67797.6  176797 -67843.9  176926 -67897.6
-            177053 -67958.4  177175 -68026.3  177294 -68100.9  177409 -68182.1
-            177518 -68269.5  177623 -68363  177722 -68462.2  177815 -68566.8
-            177903 -68676.4  177984 -68790.8  178059 -68909.6  178127 -69032.3
-            178187 -69158.7  178241 -69288.3  178287 -69420.7  178326 -69555.4
-            178357 -69692.2  178381 -69830.5  178397 -69969.8  178405 -70109.9
-            178405 -70180  178405 -131180  178405 -131250  178397 -131390
-            178381 -131530  178357 -131668  178326 -131805  178287 -131939
-            178241 -132072  178187 -132201  178127 -132328  178059 -132450
-            177984 -132569  177903 -132684  177815 -132793  177722 -132898
-            177623 -132997  177518 -133090  177409 -133178  177294 -133259
-            177175 -133334  177053 -133402  176926 -133462  176797 -133516
-            176664 -133562  176530 -133601  176393 -133632  176255 -133656
-            176115 -133672  175975 -133680  175905 -133680  114905 -133680
-            114835 -133680  114695 -133672  114555 -133656  114417 -133632
-            114280 -133601  114146 -133562  114013 -133516  113884 -133462
-            113757 -133402  113635 -133334  113516 -133259  113401 -133178
-            113292 -133090  113187 -132997  113088 -132898  112995 -132793
-            112907 -132684  112826 -132569  112751 -132450  112683 -132328
-            112623 -132201  112569 -132072  112523 -131939  112484 -131805
-            112453 -131668  112429 -131530  112413 -131390  112405 -131250
-            112405 -131180  112405 -70180  112405 -70109.9  112413 -69969.8
-            112429 -69830.5  112453 -69692.2  112484 -69555.4  112523 -69420.7
-            112569 -69288.3  112623 -69158.7  112683 -69032.3  112751 -68909.6
-            112826 -68790.8  112907 -68676.4  112995 -68566.8  113088 -68462.2
-            113187 -68363  113292 -68269.5  113401 -68182.1  113516 -68100.9
-            113635 -68026.3  113757 -67958.4  113884 -67897.6  114013 -67843.9
-            114146 -67797.6  114280 -67758.8  114417 -67727.6  114555 -67704.1
-            114695 -67688.4  114835 -67680.5  114905 -67680  175905 -67680
-            175975 -67680.5)
+      (path pcb 0  170015 -69135.5  170155 -69143.4  170295 -69159.1  170433 -69182.6
+            170570 -69213.8  170704 -69252.6  170837 -69298.9  170966 -69352.6
+            171093 -69413.4  171215 -69481.3  171334 -69555.9  171449 -69637.1
+            171558 -69724.5  171663 -69818  171762 -69917.2  171855 -70021.8
+            171943 -70131.4  172024 -70245.8  172099 -70364.6  172167 -70487.3
+            172227 -70613.7  172281 -70743.3  172327 -70875.7  172366 -71010.4
+            172397 -71147.2  172421 -71285.5  172437 -71424.8  172445 -71564.9
+            172445 -71635  172445 -126635  172445 -126705  172437 -126845
+            172421 -126985  172397 -127123  172366 -127260  172327 -127394
+            172281 -127527  172227 -127656  172167 -127783  172099 -127905
+            172024 -128024  171943 -128139  171855 -128248  171762 -128353
+            171663 -128452  171558 -128545  171449 -128633  171334 -128714
+            171215 -128789  171093 -128857  170966 -128917  170837 -128971
+            170704 -129017  170570 -129056  170433 -129087  170295 -129111
+            170155 -129127  170015 -129135  169945 -129135  120945 -129135
+            120875 -129135  120735 -129127  120595 -129111  120457 -129087
+            120320 -129056  120186 -129017  120053 -128971  119924 -128917
+            119797 -128857  119675 -128789  119556 -128714  119441 -128633
+            119332 -128545  119227 -128452  119128 -128353  119035 -128248
+            118947 -128139  118866 -128024  118791 -127905  118723 -127783
+            118663 -127656  118609 -127527  118563 -127394  118524 -127260
+            118493 -127123  118469 -126985  118453 -126845  118445 -126705
+            118445 -126635  118445 -71635  118445 -71564.9  118453 -71424.8
+            118469 -71285.5  118493 -71147.2  118524 -71010.4  118563 -70875.7
+            118609 -70743.3  118663 -70613.7  118723 -70487.3  118791 -70364.6
+            118866 -70245.8  118947 -70131.4  119035 -70021.8  119128 -69917.2
+            119227 -69818  119332 -69724.5  119441 -69637.1  119556 -69555.9
+            119675 -69481.3  119797 -69413.4  119924 -69352.6  120053 -69298.9
+            120186 -69252.6  120320 -69213.8  120457 -69182.6  120595 -69159.1
+            120735 -69143.4  120875 -69135.5  120945 -69135  169945 -69135
+            170015 -69135.5)
     )
     (plane GND (polygon F.Cu 0  104900 -56660  194540 -56660  196980 -59100  196980 -145420
             105350 -145420  98250 -138320  98250 -63310  104900 -56660))
@@ -65,241 +65,76 @@
     )
   )
   (placement
-    (component Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal
-      (place R4 148733.9 -94060 front -90 (PN 220))
-      (place R3 152983.9 -94060 front -90 (PN 220))
-      (place R1 144483.9 -94060 front -90 (PN 220))
-      (place R2 157233.9 -94060 front -90 (PN 220))
-    )
-    (component "Symbol:OSHW-Symbol_22.3x20mm_SilkScreen"
-      (place REF** 143049.661 -103035.339 back 0 (PN "OSHW-Symbol_22.3x20mm_SilkScreen"))
-      (place IMG3 115940.534 -82330 back 0 (PN "WEEE-Logo_8.4x12mm_SilkScreen"))
-      (place IMG1 174617.377 -83080 front 0 (PN LOGO))
-      (place LOGO1 131593.856 -75916.184 front 0 (PN LOGO))
-    )
-    (component MountingHole:MountingHole_2.7mm_M2.5_DIN965_Pad_TopBottom
-      (place H3 115940.5 -71215.5 front 0 (PN MountingHole_Pad))
-      (place H1 174869.5 -71215.5 front 0 (PN MountingHole_Pad))
-      (place H4 115940.5 -130144.5 front 0 (PN MountingHole_Pad))
-      (place H2 174869.5 -130144.5 front 0 (PN MountingHole_Pad))
-    )
-    (component Capacitor_THT:C_Disc_D10.0mm_W2.5mm_P5.00mm
-      (place C2 138983.9 -100760 front 90 (PN 100nF))
-      (place C3 138983.9 -112990 front 90 (PN 100nF))
-    )
-    (component "Package_DIP:DIP-16_W7.62mm"
-      (place U4 134710 -106685 front -90 (PN 74HC595))
-      (place U3 134710 -94455 front -90 (PN 74HC595))
-    )
-    (component Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal::1
-      (place R5 142275.1 -126385 front 180 (PN 10k))
-    )
-    (component Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal::2
-      (place R6 132115.1 -121875 front 0 (PN 10k))
-    )
-    (component Capacitor_THT:C_Disc_D10.0mm_W2.5mm_P5.00mm::1
-      (place C5 126440.1 -126370 front 180 (PN 100nF))
-      (place C6 126440.1 -121860 front 180 (PN 100nF))
-    )
-    (component Button_Switch_THT:SW_PUSH_6mm
-      (place SW2 153200 -126370 front 180 (PN SW_Push))
-      (place SW1 165200 -126370 front 180 (PN SW_Push))
-    )
-    (component Capacitor_THT:C_Disc_D10.0mm_W2.5mm_P5.00mm::2
-      (place C1 159320 -110350 front -90 (PN 100nF))
-    )
     (component "Package_DIP:DIP-8_W7.62mm"
-      (place U1 155260 -116660 front 180 (PN ATtiny85))
+      (place U1 156185 -116660 front 180 (PN ATtiny85))
     )
     (component TestPoint:TestPoint_2Pads_Pitch2.54mm_Drill0.8mm
-      (place TP1 170480 -104874.2 front 0 (PN TestPoint_2Pole))
+      (place TP1 143560 -119550 front -90 (PN TestPoint_2Pole))
     )
     (component Connector_PinHeader_2.54mm:PinHeader_2x03_P2.54mm_Vertical
-      (place J1 165090 -110238.6 front 0 (PN Conn_01x06_Pin))
+      (place J1 165615 -109759.975 front 0 (PN Conn_01x06_Pin))
+    )
+    (component Button_Switch_THT:SW_PUSH_6mm
+      (place SW1 132970 -118420 front 0 (PN SW_Push))
+      (place SW2 121470 -118420 front 0 (PN SW_Push))
+    )
+    (component Capacitor_THT:C_Disc_D10.0mm_W2.5mm_P5.00mm
+      (place C1 160245 -110350 front -90 (PN 100nF))
+    )
+    (component Capacitor_THT:C_Disc_D10.0mm_W2.5mm_P5.00mm::1
+      (place C6 163150 -125630 front 0 (PN 100nF))
+      (place C5 163150 -121120 front 0 (PN 100nF))
     )
     (component "Connector_Molex:Molex_KK-254_AE-6410-02A_1x02_P2.54mm_Vertical"
-      (place J2 171750 -99455 front 90 (PN Conn_01x02_Pin))
+      (place J2 167590 -97320 front 90 (PN Conn_01x02_Pin))
     )
     (component Capacitor_THT:CP_Radial_D5.0mm_P2.50mm
-      (place C4 164330 -98180 front 180 (PN 10uF))
+      (place C4 167590 -101364.888 front -90 (PN 10uF))
+    )
+    (component "Package_DIP:DIP-16_W7.62mm"
+      (place U3 139295 -94015 front -90 (PN 74HC595))
+      (place U4 139295 -106245 front -90 (PN 74HC595))
+    )
+    (component Capacitor_THT:C_Disc_D10.0mm_W2.5mm_P5.00mm::2
+      (place C2 143568.9 -100320 front 90 (PN 100nF))
+      (place C3 143568.9 -112550 front 90 (PN 100nF))
+    )
+    (component Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal
+      (place R2 161768.9 -94060 front -90 (PN 220))
+      (place R1 149018.9 -94060 front -90 (PN 220))
+      (place R4 153268.9 -94060 front -90 (PN 220))
+      (place R3 157518.9 -94060 front -90 (PN 220))
+    )
+    (component SilkScreen:thehorseishere
+      (place LOGO1 131593.856 -75916.184 front 0 (PN LOGO))
+      (place IMG3 123011.602 -78286.602 back 0 (PN "WEEE-Logo_8.4x12mm_SilkScreen"))
+      (place IMD2 155470 -103035.339 back 0 (PN "OSHW-Symbol_22.3x20mm_SilkScreen"))
+      (place IMG2 165650 -83270 back 0 (PN LOGO))
+    )
+    (component Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal::1
+      (place R6 157360 -125630 front 180 (PN 10k))
+    )
+    (component Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal::2
+      (place R5 147200 -121120 front 0 (PN 10k))
     )
     (component "Display_7Segment:CA56-12SURKWA"
       (place U2 139064.7 -88380 front 90 (PN "CC56-12SURKWA"))
     )
+    (component Calibration_Scale:Gauge_10mm_Type3_SilkScreenTop
+      (place design1 132600 -113490 back 0 (PN Gauge_10mm_Type3_SilkScreenTop))
+    )
+    (component "Symbol:Symbol_GNU-Logo_SilkscreenTop"
+      (place IMG1 164262.864 -119537.864 back 0 (PN "Symbol_GNU-Logo_SilkscreenTop"))
+    )
   )
   (library
-    (image Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal
-      (outline (polygon signal 0  11205 1495  11205 -1495  -1045 -1495  -1045 1495))
-      (outline (path signal 120  1040 0  1810 0))
-      (outline (path signal 120  9120 0  8350 0))
-      (outline (path signal 120  1810 1370  1810 -1370  8350 -1370  8350 1370  1810 1370))
-      (outline (path signal 100  0 0  1930 0))
-      (outline (path signal 100  10160 0  8230 0))
-      (outline (path signal 100  1930 1250  1930 -1250  8230 -1250  8230 1250  1930 1250))
-      (pin Round[A]Pad_1600.000000_um 1 0 0)
-      (pin Round[A]Pad_1600.000000_um 2 10160 0)
-    )
-    (image "Symbol:OSHW-Symbol_22.3x20mm_SilkScreen"
-    )
-    (image MountingHole:MountingHole_2.7mm_M2.5_DIN965_Pad_TopBottom
-      (outline (polygon signal 0  398.432 2566.72  710.825 2498.31  1012.45 2392.02  1298.73 2249.47
-            1565.32 2072.82  1808.18 1864.75  2023.63 1628.41  2208.41 1367.38
-            2359.7 1085.63  2475.23 787.432  2553.23 477.281  2592.54 159.861
-            2595 0  2592.54 -159.86  2553.23 -477.28  2475.23 -787.431  2359.7 -1085.63
-            2208.41 -1367.38  2023.63 -1628.41  1808.18 -1864.75  1565.32 -2072.82
-            1298.73 -2249.47  1012.45 -2392.01  710.825 -2498.3  398.432 -2566.72
-            79.989 -2596.23  -239.666 -2586.38  -555.687 -2537.32  -863.274 -2449.81
-            -1157.79 -2325.15  -1434.75 -2165.25  -1689.95 -1972.53  -1919.55 -1749.89
-            -2120.04 -1500.74  -2288.39 -1228.84  -2422.06 -938.315  -2519.01 -633.554
-            -2577.77 -319.199  -2597.46 0  -2577.77 319.2  -2519.01 633.555
-            -2422.06 938.316  -2288.39 1228.84  -2120.04 1500.74  -1919.55 1749.89
-            -1689.95 1972.53  -1434.75 2165.25  -1157.79 2325.15  -863.274 2449.81
-            -555.687 2537.32  -239.666 2586.38  79.989 2596.23))
-      (outline (path signal 150  2350 0  2330.71 -300.511  2273.14 -596.088  2178.25 -881.877
-            2047.6 -1153.19  1883.32 -1405.56  1688.12 -1634.85  1465.2 -1837.3
-            1218.22 -2009.59  951.241 -2148.87  668.64 -2252.87  375.06 -2319.88
-            75.321 -2348.79  -225.654 -2339.14  -522.924 -2291.08  -811.608 -2205.4
-            -1086.96 -2083.51  -1344.47 -1927.4  -1579.91 -1739.65  -1789.4 -1523.34
-            -1969.51 -1282.01  -2117.28 -1019.63  -2230.28 -740.504  -2306.66 -449.223
-            -2345.17 -150.565  -2345.17 150.565  -2306.66 449.223  -2230.28 740.504
-            -2117.28 1019.63  -1969.51 1282.01  -1789.4 1523.34  -1579.91 1739.65
-            -1344.47 1927.4  -1086.96 2083.51  -811.608 2205.4  -522.924 2291.08
-            -225.654 2339.14  75.321 2348.79  375.06 2319.88  668.64 2252.87
-            951.241 2148.87  1218.22 2009.59  1465.2 1837.3  1688.12 1634.85
-            1883.32 1405.56  2047.6 1153.19  2178.25 881.877  2273.14 596.088
-            2330.71 300.511  2350 0))
-      (pin Round[A]Pad_3100.000000_um 1 0 0)
-      (pin Round[T]Pad_4700.000000_um 1@1 0 0)
-      (pin Round[B]Pad_4700.000000_um 1@2 0 0)
-    )
-    (image Capacitor_THT:C_Disc_D10.0mm_W2.5mm_P5.00mm
-      (outline (polygon signal 0  -2745 -1495  -2745 1495  7745 1495  7745 -1495))
-      (outline (path signal 100  -2500 1250  -2500 -1250  7500 -1250  7500 1250  -2500 1250))
-      (outline (path signal 120  -2620 -1370  -2620 1370))
-      (outline (path signal 120  7620 -1370  -2620 -1370))
-      (outline (path signal 120  -2620 1370  7620 1370))
-      (outline (path signal 120  7620 1370  7620 -1370))
-      (pin Round[A]Pad_1600.000000_um 2 5000 0)
-      (pin Round[A]Pad_1600.000000_um 1 0 0)
-    )
-    (image "Package_DIP:DIP-16_W7.62mm"
-      (outline (polygon signal 0  8665 1515  8665 -19295  -1055 -19295  -1055 1515))
-      (outline (path signal 100  6985 1270  6985 -19050))
-      (outline (path signal 100  1635 1270  6985 1270))
-      (outline (path signal 100  635 270  1635 1270))
-      (outline (path signal 100  6985 -19050  635 -19050))
-      (outline (path signal 100  635 -19050  635 270))
-      (outline (polygon signal 0  4750 1330  4761.46 1365.27  4791.46 1387.06  4828.54 1387.06
-            4858.54 1365.27  4870 1330  4851.95 1135.23  4798.42 947.084
-            4711.23 771.982  4593.35 615.883  4448.79 484.102  4282.48 381.127
-            4100.08 310.465  3907.8 274.522  3712.2 274.522  3519.92 310.465
-            3337.52 381.127  3171.21 484.102  3026.65 615.883  2908.77 771.982
-            2821.58 947.084  2768.05 1135.23  2750 1330  2761.46 1365.27
-            2791.46 1387.06  2828.54 1387.06  2858.54 1365.27  2870 1330
-            2870 1237.42  2906.12 1055.81  2976.98 884.743  3079.86 730.785
-            3210.78 599.855  3364.74 496.983  3535.81 426.124  3717.42 390
-            3902.58 390  4084.19 426.124  4255.26 496.983  4409.22 599.855
-            4540.15 730.785  4643.02 884.743  4713.88 1055.81  4750 1237.42
-            4750 1330))
-      (outline (path signal 120  6460 1330  4810 1330))
-      (outline (path signal 120  2810 1330  1160 1330))
-      (outline (path signal 120  1160 1330  1160 -19110))
-      (outline (path signal 120  6460 -19110  6460 1330))
-      (outline (path signal 120  1160 -19110  6460 -19110))
-      (pin Round[A]Pad_1600.000000_um 16 7620 0)
-      (pin Round[A]Pad_1600.000000_um 15 7620 -2540)
-      (pin Round[A]Pad_1600.000000_um 14 7620 -5080)
-      (pin Round[A]Pad_1600.000000_um 13 7620 -7620)
-      (pin Round[A]Pad_1600.000000_um 12 7620 -10160)
-      (pin Round[A]Pad_1600.000000_um 11 7620 -12700)
-      (pin Round[A]Pad_1600.000000_um 10 7620 -15240)
-      (pin Round[A]Pad_1600.000000_um 9 7620 -17780)
-      (pin Round[A]Pad_1600.000000_um 8 0 -17780)
-      (pin Round[A]Pad_1600.000000_um 7 0 -15240)
-      (pin Round[A]Pad_1600.000000_um 6 0 -12700)
-      (pin Round[A]Pad_1600.000000_um 5 0 -10160)
-      (pin Round[A]Pad_1600.000000_um 4 0 -7620)
-      (pin Round[A]Pad_1600.000000_um 3 0 -5080)
-      (pin Round[A]Pad_1600.000000_um 2 0 -2540)
-      (pin RoundRect[A]Pad_1600.000000x1600.000000_250.951000_um_0.000000_0 1 0 0)
-    )
-    (image Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal::1
-      (outline (polygon signal 0  -1045 1495  11205 1495  11205 -1495  -1045 -1495))
-      (outline (path signal 100  1930 1250  8230 1250  8230 -1250  1930 -1250  1930 1250))
-      (outline (path signal 100  0 0  1930 0))
-      (outline (path signal 100  10160 0  8230 0))
-      (outline (path signal 120  1810 1370  8350 1370  8350 -1370  1810 -1370  1810 1370))
-      (outline (path signal 120  1040 0  1810 0))
-      (outline (path signal 120  9120 0  8350 0))
-      (pin Round[A]Pad_1600.000000_um 2 10160 0)
-      (pin Round[A]Pad_1600.000000_um 1 0 0)
-    )
-    (image Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal::2
-      (outline (polygon signal 0  11205 -1495  -1045 -1495  -1045 1495  11205 1495))
-      (outline (path signal 100  1930 1250  8230 1250  8230 -1250  1930 -1250  1930 1250))
-      (outline (path signal 100  10160 0  8230 0))
-      (outline (path signal 100  0 0  1930 0))
-      (outline (path signal 120  1810 1370  8350 1370  8350 -1370  1810 -1370  1810 1370))
-      (outline (path signal 120  9120 0  8350 0))
-      (outline (path signal 120  1040 0  1810 0))
-      (pin Round[A]Pad_1600.000000_um 2 10160 0)
-      (pin Round[A]Pad_1600.000000_um 1 0 0)
-    )
-    (image Capacitor_THT:C_Disc_D10.0mm_W2.5mm_P5.00mm::1
-      (outline (polygon signal 0  -2745 1495  7745 1495  7745 -1495  -2745 -1495))
-      (outline (path signal 100  -2500 1250  7500 1250  7500 -1250  -2500 -1250  -2500 1250))
-      (outline (path signal 120  -2620 1370  7620 1370))
-      (outline (path signal 120  -2620 -1370  -2620 1370))
-      (outline (path signal 120  7620 1370  7620 -1370))
-      (outline (path signal 120  7620 -1370  -2620 -1370))
-      (pin Round[A]Pad_1600.000000_um 2 5000 0)
-      (pin Round[A]Pad_1600.000000_um 1 0 0)
-    )
-    (image Button_Switch_THT:SW_PUSH_6mm
-      (outline (polygon signal 0  -1495 1495  7995 1495  7995 -5995  -1495 -5995))
-      (outline (path signal 100  1234.44 -2250  1253.21 -1975.55  1309.18 -1706.21  1401.3 -1447
-            1527.86 -1202.74  1686.5 -978.002  1874.27 -776.953  2087.66 -603.345
-            2322.71 -460.411  2575.03 -350.813  2839.92 -276.593  3112.45 -239.135
-            3387.55 -239.135  3660.08 -276.593  3924.97 -350.813  4177.29 -460.411
-            4412.34 -603.345  4625.73 -776.953  4813.5 -978.002  4972.14 -1202.74
-            5098.7 -1447  5190.82 -1706.21  5246.79 -1975.55  5265.56 -2250
-            5246.79 -2524.45  5190.82 -2793.79  5098.7 -3053  4972.14 -3297.26
-            4813.5 -3522  4625.73 -3723.05  4412.34 -3896.66  4177.29 -4039.59
-            3924.97 -4149.19  3660.08 -4223.41  3387.55 -4260.86  3112.45 -4260.86
-            2839.92 -4223.41  2575.03 -4149.19  2322.71 -4039.59  2087.66 -3896.66
-            1874.27 -3723.05  1686.5 -3522  1527.86 -3297.26  1401.3 -3053
-            1309.18 -2793.79  1253.21 -2524.45  1234.44 -2250))
-      (outline (path signal 100  250 750  3250 750))
-      (outline (path signal 100  250 -5250  250 750))
-      (outline (path signal 100  3250 750  6250 750))
-      (outline (path signal 100  6250 750  6250 -5250))
-      (outline (path signal 100  6250 -5250  250 -5250))
-      (outline (path signal 120  -250 -1500  -250 -3000))
-      (outline (path signal 120  1000 -5500  5500 -5500))
-      (outline (path signal 120  5500 1000  1000 1000))
-      (outline (path signal 120  6750 -3000  6750 -1500))
-      (pin Round[A]Pad_2000.000000_um (rotate 90) 2 6500 -4500)
-      (pin Round[A]Pad_2000.000000_um (rotate 90) 2@1 0 -4500)
-      (pin Round[A]Pad_2000.000000_um (rotate 90) 1 6500 0)
-      (pin Round[A]Pad_2000.000000_um (rotate 90) 1@1 0 0)
-    )
-    (image Capacitor_THT:C_Disc_D10.0mm_W2.5mm_P5.00mm::2
-      (outline (polygon signal 0  7745 1495  7745 -1495  -2745 -1495  -2745 1495))
-      (outline (path signal 100  -2500 1250  -2500 -1250  7500 -1250  7500 1250  -2500 1250))
-      (outline (path signal 120  7620 1370  7620 -1370))
-      (outline (path signal 120  -2620 1370  7620 1370))
-      (outline (path signal 120  7620 -1370  -2620 -1370))
-      (outline (path signal 120  -2620 -1370  -2620 1370))
-      (pin Round[A]Pad_1600.000000_um 2 5000 0)
-      (pin Round[A]Pad_1600.000000_um 1 0 0)
-    )
     (image "Package_DIP:DIP-8_W7.62mm"
       (outline (polygon signal 0  -1055 1515  8665 1515  8665 -9135  -1055 -9135))
-      (outline (path signal 100  6985 1270  6985 -8890))
-      (outline (path signal 100  1635 1270  6985 1270))
-      (outline (path signal 100  635 270  1635 1270))
-      (outline (path signal 100  6985 -8890  635 -8890))
-      (outline (path signal 100  635 -8890  635 270))
+      (outline (path signal 120  6460 -8950  6460 1330))
+      (outline (path signal 120  6460 1330  4810 1330))
+      (outline (path signal 120  2810 1330  1160 1330))
+      (outline (path signal 120  1160 -8950  6460 -8950))
+      (outline (path signal 120  1160 1330  1160 -8950))
       (outline (polygon signal 0  4750 1330  4761.46 1365.27  4791.46 1387.06  4828.54 1387.06
             4858.54 1365.27  4870 1330  4851.95 1135.23  4798.42 947.084
             4711.23 771.982  4593.35 615.883  4448.79 484.102  4282.48 381.127
@@ -312,31 +147,31 @@
             3902.58 390  4084.19 426.124  4255.26 496.983  4409.22 599.855
             4540.15 730.785  4643.02 884.743  4713.88 1055.81  4750 1237.42
             4750 1330))
-      (outline (path signal 120  6460 1330  4810 1330))
-      (outline (path signal 120  2810 1330  1160 1330))
-      (outline (path signal 120  1160 1330  1160 -8950))
-      (outline (path signal 120  6460 -8950  6460 1330))
-      (outline (path signal 120  1160 -8950  6460 -8950))
-      (pin Round[A]Pad_1600.000000_um 8 7620 0)
-      (pin Round[A]Pad_1600.000000_um 7 7620 -2540)
-      (pin Round[A]Pad_1600.000000_um 6 7620 -5080)
-      (pin Round[A]Pad_1600.000000_um 5 7620 -7620)
-      (pin Round[A]Pad_1600.000000_um 4 0 -7620)
-      (pin Round[A]Pad_1600.000000_um 3 0 -5080)
-      (pin Round[A]Pad_1600.000000_um 2 0 -2540)
+      (outline (path signal 100  6985 -8890  635 -8890))
+      (outline (path signal 100  6985 1270  6985 -8890))
+      (outline (path signal 100  1635 1270  6985 1270))
+      (outline (path signal 100  635 -8890  635 270))
+      (outline (path signal 100  635 270  1635 1270))
       (pin RoundRect[A]Pad_1600.000000x1600.000000_250.951000_um_0.000000_0 1 0 0)
+      (pin Round[A]Pad_1600.000000_um 2 0 -2540)
+      (pin Round[A]Pad_1600.000000_um 3 0 -5080)
+      (pin Round[A]Pad_1600.000000_um 4 0 -7620)
+      (pin Round[A]Pad_1600.000000_um 5 7620 -7620)
+      (pin Round[A]Pad_1600.000000_um 6 7620 -5080)
+      (pin Round[A]Pad_1600.000000_um 7 7620 -2540)
+      (pin Round[A]Pad_1600.000000_um 8 7620 0)
     )
     (image TestPoint:TestPoint_2Pads_Pitch2.54mm_Drill0.8mm
-      (outline (polygon signal 0  3795 497.928  3795 -497.928  3147.93 -1145  -647.928 -1145
-            -1295 -497.928  -1295 497.928  -647.928 1145  3147.93 1145))
-      (outline (path signal 150  3070 900  3570 400))
-      (outline (path signal 150  -530 900  3070 900))
-      (outline (path signal 150  3570 400  3570 -400))
-      (outline (path signal 150  -1030 400  -530 900))
-      (outline (path signal 150  3570 -400  3070 -900))
-      (outline (path signal 150  -1030 -400  -1030 400))
-      (outline (path signal 150  3070 -900  -530 -900))
+      (outline (polygon signal 0  -647.928 1145  3147.93 1145  3795 497.928  3795 -497.928
+            3147.93 -1145  -647.928 -1145  -1295 -497.928  -1295 497.928))
       (outline (path signal 150  -530 -900  -1030 -400))
+      (outline (path signal 150  3070 -900  -530 -900))
+      (outline (path signal 150  -1030 -400  -1030 400))
+      (outline (path signal 150  3570 -400  3070 -900))
+      (outline (path signal 150  -1030 400  -530 900))
+      (outline (path signal 150  3570 400  3570 -400))
+      (outline (path signal 150  -530 900  3070 900))
+      (outline (path signal 150  3070 900  3570 400))
       (pin Round[A]Pad_1400.000000_um 1 0 0)
       (pin Round[A]Pad_1400.000000_um 2 2540 0)
     )
@@ -361,6 +196,54 @@
       (pin Round[A]Pad_1700.000000_um 4 2540 -2540)
       (pin Round[A]Pad_1700.000000_um 5 0 -5080)
       (pin Round[A]Pad_1700.000000_um 6 2540 -5080)
+    )
+    (image Button_Switch_THT:SW_PUSH_6mm
+      (outline (polygon signal 0  7995 -5995  -1495 -5995  -1495 1495  7995 1495))
+      (outline (path signal 120  -250 -1500  -250 -3000))
+      (outline (path signal 120  1000 -5500  5500 -5500))
+      (outline (path signal 120  5500 1000  1000 1000))
+      (outline (path signal 120  6750 -3000  6750 -1500))
+      (outline (path signal 100  250 750  3250 750))
+      (outline (path signal 100  250 -5250  250 750))
+      (outline (path signal 100  3250 750  6250 750))
+      (outline (path signal 100  6250 750  6250 -5250))
+      (outline (path signal 100  6250 -5250  250 -5250))
+      (outline (path signal 100  5265.56 -2250  5246.79 -2524.45  5190.82 -2793.79  5098.7 -3053
+            4972.14 -3297.26  4813.5 -3522  4625.73 -3723.05  4412.34 -3896.66
+            4177.29 -4039.59  3924.97 -4149.19  3660.08 -4223.41  3387.55 -4260.86
+            3112.45 -4260.86  2839.92 -4223.41  2575.03 -4149.19  2322.71 -4039.59
+            2087.66 -3896.66  1874.27 -3723.05  1686.5 -3522  1527.86 -3297.26
+            1401.3 -3053  1309.18 -2793.79  1253.21 -2524.45  1234.44 -2250
+            1253.21 -1975.55  1309.18 -1706.21  1401.3 -1447  1527.86 -1202.74
+            1686.5 -978.002  1874.27 -776.953  2087.66 -603.345  2322.71 -460.411
+            2575.03 -350.813  2839.92 -276.593  3112.45 -239.135  3387.55 -239.135
+            3660.08 -276.593  3924.97 -350.813  4177.29 -460.411  4412.34 -603.345
+            4625.73 -776.953  4813.5 -978.002  4972.14 -1202.74  5098.7 -1447
+            5190.82 -1706.21  5246.79 -1975.55  5265.56 -2250))
+      (pin Round[A]Pad_2000.000000_um (rotate 90) 1 0 0)
+      (pin Round[A]Pad_2000.000000_um (rotate 90) 1@1 6500 0)
+      (pin Round[A]Pad_2000.000000_um (rotate 90) 2 0 -4500)
+      (pin Round[A]Pad_2000.000000_um (rotate 90) 2@1 6500 -4500)
+    )
+    (image Capacitor_THT:C_Disc_D10.0mm_W2.5mm_P5.00mm
+      (outline (polygon signal 0  7745 1495  7745 -1495  -2745 -1495  -2745 1495))
+      (outline (path signal 120  -2620 -1370  -2620 1370))
+      (outline (path signal 120  7620 -1370  -2620 -1370))
+      (outline (path signal 120  -2620 1370  7620 1370))
+      (outline (path signal 120  7620 1370  7620 -1370))
+      (outline (path signal 100  -2500 1250  -2500 -1250  7500 -1250  7500 1250  -2500 1250))
+      (pin Round[A]Pad_1600.000000_um 1 0 0)
+      (pin Round[A]Pad_1600.000000_um 2 5000 0)
+    )
+    (image Capacitor_THT:C_Disc_D10.0mm_W2.5mm_P5.00mm::1
+      (outline (polygon signal 0  7745 -1495  -2745 -1495  -2745 1495  7745 1495))
+      (outline (path signal 120  -2620 1370  7620 1370))
+      (outline (path signal 120  -2620 -1370  -2620 1370))
+      (outline (path signal 120  7620 1370  7620 -1370))
+      (outline (path signal 120  7620 -1370  -2620 -1370))
+      (outline (path signal 100  -2500 1250  7500 1250  7500 -1250  -2500 -1250  -2500 1250))
+      (pin Round[A]Pad_1600.000000_um 1 0 0)
+      (pin Round[A]Pad_1600.000000_um 2 5000 0)
     )
     (image "Connector_Molex:Molex_KK-254_AE-6410-02A_1x02_P2.54mm_Vertical"
       (outline (polygon signal 0  -1765 -3375  -1765 3415  4315 3415  4315 -3375))
@@ -387,143 +270,140 @@
       (pin Oval[A]Pad_1740.000000x2190.000000_um 2 2540 0)
     )
     (image Capacitor_THT:CP_Radial_D5.0mm_P2.50mm
-      (outline (polygon signal 0  754.749 -2702.5  432.606 -2623.1  122.389 -2505.45  -171.387 -2351.26
-            -444.433 -2162.79  -692.778 -1942.78  -912.793 -1694.43  -1101.26 -1421.39
-            -1255.45 -1127.61  -1373.1 -817.395  -1452.5 -495.252  -1492.5 -165.845
-            -1495 0  -1492.5 165.844  -1452.5 495.251  -1373.1 817.394  -1255.45 1127.61
-            -1101.26 1421.39  -912.793 1694.43  -692.778 1942.78  -444.433 2162.79
-            -171.387 2351.26  122.389 2505.45  432.606 2623.1  754.749 2702.5
-            1084.11 2742.49  1415.89 2742.49  1745.25 2702.5  2067.39 2623.1
-            2377.61 2505.45  2671.39 2351.26  2944.43 2162.79  3192.78 1942.78
-            3412.79 1694.43  3601.26 1421.39  3755.45 1127.61  3873.1 817.394
-            3952.5 495.251  3992.49 165.886  3992.49 -165.887  3952.5 -495.252
-            3873.1 -817.395  3755.45 -1127.61  3601.26 -1421.39  3412.79 -1694.43
-            3192.78 -1942.78  2944.43 -2162.79  2671.39 -2351.26  2377.61 -2505.45
-            2067.39 -2623.1  1745.25 -2702.5  1415.89 -2742.49  1084.11 -2742.49))
+      (outline (polygon signal 0  -1452.5 495.251  -1373.1 817.394  -1255.45 1127.61  -1101.26 1421.39
+            -912.794 1694.43  -692.779 1942.78  -444.434 2162.79  -171.388 2351.26
+            122.388 2505.45  432.605 2623.1  754.748 2702.5  1084.15 2742.5
+            1250 2745  1415.84 2742.5  1745.25 2702.5  2067.39 2623.1  2377.61 2505.45
+            2671.39 2351.26  2944.43 2162.79  3192.78 1942.78  3412.79 1694.43
+            3601.26 1421.39  3755.45 1127.61  3873.1 817.394  3952.5 495.251
+            3992.49 165.886  3992.49 -165.886  3952.5 -495.252  3873.1 -817.395
+            3755.45 -1127.61  3601.26 -1421.39  3412.79 -1694.43  3192.78 -1942.78
+            2944.43 -2162.79  2671.39 -2351.26  2377.61 -2505.45  2067.39 -2623.1
+            1745.25 -2702.5  1415.89 -2742.49  1084.11 -2742.49  754.748 -2702.5
+            432.605 -2623.1  122.388 -2505.45  -171.388 -2351.26  -444.434 -2162.79
+            -692.779 -1942.78  -912.794 -1694.43  -1101.26 -1421.39  -1255.45 -1127.61
+            -1373.1 -817.395  -1452.5 -495.252  -1492.49 -165.886  -1492.49 165.886))
+      (outline (path signal 120  1490 -1040  1490 -2569))
+      (outline (path signal 120  1530 -1040  1530 -2565))
+      (outline (path signal 120  1570 -1040  1570 -2560))
+      (outline (path signal 120  1610 -1040  1610 -2555))
+      (outline (path signal 120  1650 -1040  1650 -2549))
+      (outline (path signal 120  1690 -1040  1690 -2543))
+      (outline (path signal 120  1730 -1040  1730 -2536))
+      (outline (path signal 120  1770 -1040  1770 -2528))
+      (outline (path signal 120  1810 -1040  1810 -2519))
+      (outline (path signal 120  1850 -1040  1850 -2510))
+      (outline (path signal 120  1890 -1040  1890 -2501))
+      (outline (path signal 120  1930 -1040  1930 -2490))
+      (outline (path signal 120  1970 -1040  1970 -2479))
+      (outline (path signal 120  2010 -1040  2010 -2467))
+      (outline (path signal 120  2050 -1040  2050 -2455))
+      (outline (path signal 120  2090 -1040  2090 -2442))
+      (outline (path signal 120  2130 -1040  2130 -2428))
+      (outline (path signal 120  2170 -1040  2170 -2413))
+      (outline (path signal 120  2210 -1040  2210 -2398))
+      (outline (path signal 120  2250 -1040  2250 -2382))
+      (outline (path signal 120  2290 -1040  2290 -2365))
+      (outline (path signal 120  2330 -1040  2330 -2347))
+      (outline (path signal 120  2370 -1040  2370 -2329))
+      (outline (path signal 120  2410 -1040  2410 -2309))
+      (outline (path signal 120  2450 -1040  2450 -2289))
+      (outline (path signal 120  2490 -1040  2490 -2268))
+      (outline (path signal 120  2530 -1040  2530 -2246))
+      (outline (path signal 120  2570 -1040  2570 -2223))
+      (outline (path signal 120  2610 -1040  2610 -2199))
+      (outline (path signal 120  2650 -1040  2650 -2175))
+      (outline (path signal 120  2690 -1040  2690 -2149))
+      (outline (path signal 120  2730 -1040  2730 -2122))
+      (outline (path signal 120  2770 -1040  2770 -2094))
+      (outline (path signal 120  2810 -1040  2810 -2065))
+      (outline (path signal 120  2850 -1040  2850 -2035))
+      (outline (path signal 120  2890 -1040  2890 -2003))
+      (outline (path signal 120  2930 -1040  2930 -1970))
+      (outline (path signal 120  2970 -1040  2970 -1936))
+      (outline (path signal 120  3010 -1040  3010 -1901))
+      (outline (path signal 120  3050 -1040  3050 -1864))
+      (outline (path signal 120  3090 -1040  3090 -1825))
+      (outline (path signal 120  3130 -1040  3130 -1785))
+      (outline (path signal 120  3170 -1040  3170 -1743))
+      (outline (path signal 120  3210 -1040  3210 -1699))
+      (outline (path signal 120  3250 -1040  3250 -1652))
+      (outline (path signal 120  3290 -1040  3290 -1604))
+      (outline (path signal 120  3330 -1040  3330 -1553))
+      (outline (path signal 120  3370 -1040  3370 -1499))
+      (outline (path signal 120  3410 -1040  3410 -1443))
+      (outline (path signal 120  3450 -1040  3450 -1383))
+      (outline (path signal 120  3490 -1040  3490 -1319))
+      (outline (path signal 120  3530 -1040  3530 -1251))
+      (outline (path signal 120  3850 283  3850 -283))
+      (outline (path signal 120  3810 517  3810 -517))
+      (outline (path signal 120  3770 677  3770 -677))
+      (outline (path signal 120  3730 805  3730 -805))
+      (outline (path signal 120  3690 914  3690 -914))
+      (outline (path signal 120  3650 1011  3650 -1011))
+      (outline (path signal 120  3610 1098  3610 -1098))
+      (outline (path signal 120  3570 1177  3570 -1177))
+      (outline (path signal 120  3530 1251  3530 1040))
+      (outline (path signal 120  3490 1319  3490 1040))
+      (outline (path signal 120  3450 1383  3450 1040))
+      (outline (path signal 120  3410 1443  3410 1040))
       (outline (path signal 120  -1554.78 1475  -1054.78 1475))
+      (outline (path signal 120  3370 1499  3370 1040))
+      (outline (path signal 120  3330 1553  3330 1040))
+      (outline (path signal 120  3290 1604  3290 1040))
+      (outline (path signal 120  3250 1652  3250 1040))
+      (outline (path signal 120  3210 1699  3210 1040))
       (outline (path signal 120  -1304.78 1725  -1304.78 1225))
+      (outline (path signal 120  3170 1743  3170 1040))
+      (outline (path signal 120  3130 1785  3130 1040))
+      (outline (path signal 120  3090 1825  3090 1040))
+      (outline (path signal 120  3050 1864  3050 1040))
+      (outline (path signal 120  3010 1901  3010 1040))
+      (outline (path signal 120  2970 1936  2970 1040))
+      (outline (path signal 120  2930 1970  2930 1040))
+      (outline (path signal 120  2890 2003  2890 1040))
+      (outline (path signal 120  2850 2035  2850 1040))
+      (outline (path signal 120  2810 2065  2810 1040))
+      (outline (path signal 120  2770 2094  2770 1040))
+      (outline (path signal 120  2730 2122  2730 1040))
+      (outline (path signal 120  2690 2149  2690 1040))
+      (outline (path signal 120  2650 2175  2650 1040))
+      (outline (path signal 120  2610 2199  2610 1040))
+      (outline (path signal 120  2570 2223  2570 1040))
+      (outline (path signal 120  2530 2246  2530 1040))
+      (outline (path signal 120  2490 2268  2490 1040))
+      (outline (path signal 120  2450 2289  2450 1040))
+      (outline (path signal 120  2410 2309  2410 1040))
+      (outline (path signal 120  2370 2329  2370 1040))
+      (outline (path signal 120  2330 2347  2330 1040))
+      (outline (path signal 120  2290 2365  2290 1040))
+      (outline (path signal 120  2250 2382  2250 1040))
+      (outline (path signal 120  2210 2398  2210 1040))
+      (outline (path signal 120  2170 2413  2170 1040))
+      (outline (path signal 120  2130 2428  2130 1040))
+      (outline (path signal 120  2090 2442  2090 1040))
+      (outline (path signal 120  2050 2455  2050 1040))
+      (outline (path signal 120  2010 2467  2010 1040))
+      (outline (path signal 120  1970 2479  1970 1040))
+      (outline (path signal 120  1930 2490  1930 1040))
+      (outline (path signal 120  1890 2501  1890 1040))
+      (outline (path signal 120  1850 2510  1850 1040))
+      (outline (path signal 120  1810 2519  1810 1040))
+      (outline (path signal 120  1770 2528  1770 1040))
+      (outline (path signal 120  1730 2536  1730 1040))
+      (outline (path signal 120  1690 2543  1690 1040))
+      (outline (path signal 120  1650 2549  1650 1040))
+      (outline (path signal 120  1610 2555  1610 1040))
+      (outline (path signal 120  1570 2560  1570 1040))
+      (outline (path signal 120  1530 2565  1530 1040))
+      (outline (path signal 120  1490 2569  1490 1040))
+      (outline (path signal 120  1450 2572  1450 -2572))
+      (outline (path signal 120  1410 2575  1410 -2575))
+      (outline (path signal 120  1370 2577  1370 -2577))
+      (outline (path signal 120  1330 2579  1330 -2579))
       (outline (path signal 120  1250 2580  1250 -2580))
       (outline (path signal 120  1290 2580  1290 -2580))
-      (outline (path signal 120  1330 2579  1330 -2579))
-      (outline (path signal 120  1370 2577  1370 -2577))
-      (outline (path signal 120  1410 2575  1410 -2575))
-      (outline (path signal 120  1450 2572  1450 -2572))
-      (outline (path signal 120  1490 2569  1490 1040))
-      (outline (path signal 120  1490 -1040  1490 -2569))
-      (outline (path signal 120  1530 2565  1530 1040))
-      (outline (path signal 120  1530 -1040  1530 -2565))
-      (outline (path signal 120  1570 2560  1570 1040))
-      (outline (path signal 120  1570 -1040  1570 -2560))
-      (outline (path signal 120  1610 2555  1610 1040))
-      (outline (path signal 120  1610 -1040  1610 -2555))
-      (outline (path signal 120  1650 2549  1650 1040))
-      (outline (path signal 120  1650 -1040  1650 -2549))
-      (outline (path signal 120  1690 2543  1690 1040))
-      (outline (path signal 120  1690 -1040  1690 -2543))
-      (outline (path signal 120  1730 2536  1730 1040))
-      (outline (path signal 120  1730 -1040  1730 -2536))
-      (outline (path signal 120  1770 2528  1770 1040))
-      (outline (path signal 120  1770 -1040  1770 -2528))
-      (outline (path signal 120  1810 2519  1810 1040))
-      (outline (path signal 120  1810 -1040  1810 -2519))
-      (outline (path signal 120  1850 2510  1850 1040))
-      (outline (path signal 120  1850 -1040  1850 -2510))
-      (outline (path signal 120  1890 2501  1890 1040))
-      (outline (path signal 120  1890 -1040  1890 -2501))
-      (outline (path signal 120  1930 2490  1930 1040))
-      (outline (path signal 120  1930 -1040  1930 -2490))
-      (outline (path signal 120  1970 2479  1970 1040))
-      (outline (path signal 120  1970 -1040  1970 -2479))
-      (outline (path signal 120  2010 2467  2010 1040))
-      (outline (path signal 120  2010 -1040  2010 -2467))
-      (outline (path signal 120  2050 2455  2050 1040))
-      (outline (path signal 120  2050 -1040  2050 -2455))
-      (outline (path signal 120  2090 2442  2090 1040))
-      (outline (path signal 120  2090 -1040  2090 -2442))
-      (outline (path signal 120  2130 2428  2130 1040))
-      (outline (path signal 120  2130 -1040  2130 -2428))
-      (outline (path signal 120  2170 2413  2170 1040))
-      (outline (path signal 120  2170 -1040  2170 -2413))
-      (outline (path signal 120  2210 2398  2210 1040))
-      (outline (path signal 120  2210 -1040  2210 -2398))
-      (outline (path signal 120  2250 2382  2250 1040))
-      (outline (path signal 120  2250 -1040  2250 -2382))
-      (outline (path signal 120  2290 2365  2290 1040))
-      (outline (path signal 120  2290 -1040  2290 -2365))
-      (outline (path signal 120  2330 2347  2330 1040))
-      (outline (path signal 120  2330 -1040  2330 -2347))
-      (outline (path signal 120  2370 2329  2370 1040))
-      (outline (path signal 120  2370 -1040  2370 -2329))
-      (outline (path signal 120  2410 2309  2410 1040))
-      (outline (path signal 120  2410 -1040  2410 -2309))
-      (outline (path signal 120  2450 2289  2450 1040))
-      (outline (path signal 120  2450 -1040  2450 -2289))
-      (outline (path signal 120  2490 2268  2490 1040))
-      (outline (path signal 120  2490 -1040  2490 -2268))
-      (outline (path signal 120  2530 2246  2530 1040))
-      (outline (path signal 120  2530 -1040  2530 -2246))
-      (outline (path signal 120  2570 2223  2570 1040))
-      (outline (path signal 120  2570 -1040  2570 -2223))
-      (outline (path signal 120  2610 2199  2610 1040))
-      (outline (path signal 120  2610 -1040  2610 -2199))
-      (outline (path signal 120  2650 2175  2650 1040))
-      (outline (path signal 120  2650 -1040  2650 -2175))
-      (outline (path signal 120  2690 2149  2690 1040))
-      (outline (path signal 120  2690 -1040  2690 -2149))
-      (outline (path signal 120  2730 2122  2730 1040))
-      (outline (path signal 120  2730 -1040  2730 -2122))
-      (outline (path signal 120  2770 2094  2770 1040))
-      (outline (path signal 120  2770 -1040  2770 -2094))
-      (outline (path signal 120  2810 2065  2810 1040))
-      (outline (path signal 120  2810 -1040  2810 -2065))
-      (outline (path signal 120  2850 2035  2850 1040))
-      (outline (path signal 120  2850 -1040  2850 -2035))
-      (outline (path signal 120  2890 2003  2890 1040))
-      (outline (path signal 120  2890 -1040  2890 -2003))
-      (outline (path signal 120  2930 1970  2930 1040))
-      (outline (path signal 120  2930 -1040  2930 -1970))
-      (outline (path signal 120  2970 1936  2970 1040))
-      (outline (path signal 120  2970 -1040  2970 -1936))
-      (outline (path signal 120  3010 1901  3010 1040))
-      (outline (path signal 120  3010 -1040  3010 -1901))
-      (outline (path signal 120  3050 1864  3050 1040))
-      (outline (path signal 120  3050 -1040  3050 -1864))
-      (outline (path signal 120  3090 1825  3090 1040))
-      (outline (path signal 120  3090 -1040  3090 -1825))
-      (outline (path signal 120  3130 1785  3130 1040))
-      (outline (path signal 120  3130 -1040  3130 -1785))
-      (outline (path signal 120  3170 1743  3170 1040))
-      (outline (path signal 120  3170 -1040  3170 -1743))
-      (outline (path signal 120  3210 1699  3210 1040))
-      (outline (path signal 120  3210 -1040  3210 -1699))
-      (outline (path signal 120  3250 1652  3250 1040))
-      (outline (path signal 120  3250 -1040  3250 -1652))
-      (outline (path signal 120  3290 1604  3290 1040))
-      (outline (path signal 120  3290 -1040  3290 -1604))
-      (outline (path signal 120  3330 1553  3330 1040))
-      (outline (path signal 120  3330 -1040  3330 -1553))
-      (outline (path signal 120  3370 1499  3370 1040))
-      (outline (path signal 120  3370 -1040  3370 -1499))
-      (outline (path signal 120  3410 1443  3410 1040))
-      (outline (path signal 120  3410 -1040  3410 -1443))
-      (outline (path signal 120  3450 1383  3450 1040))
-      (outline (path signal 120  3450 -1040  3450 -1383))
-      (outline (path signal 120  3490 1319  3490 1040))
-      (outline (path signal 120  3490 -1040  3490 -1319))
-      (outline (path signal 120  3530 1251  3530 1040))
-      (outline (path signal 120  3530 -1040  3530 -1251))
-      (outline (path signal 120  3570 1177  3570 -1177))
-      (outline (path signal 120  3610 1098  3610 -1098))
-      (outline (path signal 120  3650 1011  3650 -1011))
-      (outline (path signal 120  3690 914  3690 -914))
-      (outline (path signal 120  3730 805  3730 -805))
-      (outline (path signal 120  3770 677  3770 -677))
-      (outline (path signal 120  3810 517  3810 -517))
-      (outline (path signal 120  3850 283  3850 -283))
-      (outline (path signal 120  -1370 0  -1350.9 315.806  -1293.87 627.007  -1199.74 929.065
-            -1069.89 1217.58  -906.218 1488.33  -711.098 1737.38  -487.381 1961.1
-            -238.33 2156.22  32.425 2319.89  320.935 2449.74  622.993 2543.87
-            934.194 2600.9  1250 2620  1565.81 2600.9  1877.01 2543.87  2179.07 2449.74
+      (outline (path signal 120  1250 2620  1565.81 2600.9  1877.01 2543.87  2179.07 2449.74
             2467.57 2319.89  2738.33 2156.22  2987.38 1961.1  3211.1 1737.38
             3406.22 1488.33  3569.89 1217.58  3699.74 929.065  3793.87 627.007
             3850.9 315.806  3870 0  3850.9 -315.806  3793.87 -627.007  3699.74 -929.065
@@ -532,24 +412,113 @@
             1565.81 -2600.9  1250 -2620  934.194 -2600.9  622.993 -2543.87
             320.935 -2449.74  32.425 -2319.89  -238.33 -2156.22  -487.381 -1961.1
             -711.098 -1737.38  -906.218 -1488.33  -1069.89 -1217.58  -1199.74 -929.065
-            -1293.87 -627.007  -1350.9 -315.806  -1370 0))
+            -1293.87 -627.007  -1350.9 -315.806  -1370 0  -1350.9 315.806
+            -1293.87 627.007  -1199.74 929.065  -1069.89 1217.58  -906.218 1488.33
+            -711.098 1737.38  -487.381 1961.1  -238.33 2156.22  32.425 2319.89
+            320.935 2449.74  622.993 2543.87  934.194 2600.9  1250 2620))
       (outline (path signal 100  -883.605 1087.5  -383.605 1087.5))
       (outline (path signal 100  -633.605 1337.5  -633.605 837.5))
-      (outline (path signal 100  -1250 0  -1231.05 307.221  -1174.49 609.784  -1081.18 903.104
-            -952.53 1182.73  -790.492 1444.43  -597.522 1684.24  -376.546 1898.51
-            -130.912 2084.01  135.654 2237.91  419.113 2357.89  715.167 2442.12
-            1019.33 2489.34  1326.99 2498.81  1633.48 2470.41  1934.16 2404.56
-            2224.47 2302.26  2500 2165.06  2756.59 1995.04  2990.34 1794.78
-            3197.7 1567.31  3375.54 1316.08  3521.16 1044.9  3632.36 757.882
-            3707.43 459.374  3745.26 153.902  3745.26 -153.902  3707.43 -459.374
-            3632.36 -757.882  3521.16 -1044.9  3375.54 -1316.08  3197.7 -1567.31
-            2990.34 -1794.78  2756.59 -1995.04  2500 -2165.06  2224.47 -2302.26
-            1934.16 -2404.56  1633.48 -2470.41  1326.99 -2498.81  1019.33 -2489.34
-            715.167 -2442.12  419.113 -2357.89  135.654 -2237.91  -130.912 -2084.01
-            -376.546 -1898.51  -597.522 -1684.24  -790.492 -1444.43  -952.53 -1182.73
-            -1081.18 -903.104  -1174.49 -609.784  -1231.05 -307.221  -1250 0))
+      (outline (path signal 100  1250 2500  1557.22 2481.05  1859.78 2424.49  2153.1 2331.18
+            2432.73 2202.53  2694.43 2040.49  2934.24 1847.52  3148.51 1626.55
+            3334.01 1380.91  3487.91 1114.35  3607.89 830.887  3692.12 534.833
+            3739.34 230.671  3748.81 -76.988  3720.41 -383.479  3654.56 -684.157
+            3552.26 -974.465  3415.06 -1250  3245.04 -1506.59  3044.78 -1740.34
+            2817.31 -1947.7  2566.08 -2125.54  2294.9 -2271.16  2007.88 -2382.36
+            1709.37 -2457.43  1403.9 -2495.26  1096.1 -2495.26  790.626 -2457.43
+            492.118 -2382.36  205.099 -2271.16  -66.08 -2125.54  -317.31 -1947.7
+            -544.78 -1740.34  -745.043 -1506.59  -915.064 -1250  -1052.26 -974.465
+            -1154.56 -684.157  -1220.41 -383.479  -1248.81 -76.988  -1239.34 230.671
+            -1192.12 534.833  -1107.89 830.887  -987.908 1114.35  -834.006 1380.91
+            -648.512 1626.55  -434.239 1847.52  -194.435 2040.49  67.266 2202.53
+            346.896 2331.18  640.216 2424.49  942.779 2481.05  1250 2500))
       (pin RoundRect[A]Pad_1600.000000x1600.000000_250.951000_um_0.000000_0 1 0 0)
       (pin Round[A]Pad_1600.000000_um 2 2500 0)
+    )
+    (image "Package_DIP:DIP-16_W7.62mm"
+      (outline (polygon signal 0  8665 1515  8665 -19295  -1055 -19295  -1055 1515))
+      (outline (path signal 120  1160 -19110  6460 -19110))
+      (outline (path signal 120  6460 -19110  6460 1330))
+      (outline (path signal 120  1160 1330  1160 -19110))
+      (outline (path signal 120  2810 1330  1160 1330))
+      (outline (path signal 120  6460 1330  4810 1330))
+      (outline (polygon signal 0  4750 1330  4761.46 1365.27  4791.46 1387.06  4828.54 1387.06
+            4858.54 1365.27  4870 1330  4851.95 1135.23  4798.42 947.084
+            4711.23 771.982  4593.35 615.883  4448.79 484.102  4282.48 381.127
+            4100.08 310.465  3907.8 274.522  3712.2 274.522  3519.92 310.465
+            3337.52 381.127  3171.21 484.102  3026.65 615.883  2908.77 771.982
+            2821.58 947.084  2768.05 1135.23  2750 1330  2761.46 1365.27
+            2791.46 1387.06  2828.54 1387.06  2858.54 1365.27  2870 1330
+            2870 1237.42  2906.12 1055.81  2976.98 884.743  3079.86 730.785
+            3210.78 599.855  3364.74 496.983  3535.81 426.124  3717.42 390
+            3902.58 390  4084.19 426.124  4255.26 496.983  4409.22 599.855
+            4540.15 730.785  4643.02 884.743  4713.88 1055.81  4750 1237.42
+            4750 1330))
+      (outline (path signal 100  635 -19050  635 270))
+      (outline (path signal 100  6985 -19050  635 -19050))
+      (outline (path signal 100  635 270  1635 1270))
+      (outline (path signal 100  1635 1270  6985 1270))
+      (outline (path signal 100  6985 1270  6985 -19050))
+      (pin RoundRect[A]Pad_1600.000000x1600.000000_250.951000_um_0.000000_0 1 0 0)
+      (pin Round[A]Pad_1600.000000_um 2 0 -2540)
+      (pin Round[A]Pad_1600.000000_um 3 0 -5080)
+      (pin Round[A]Pad_1600.000000_um 4 0 -7620)
+      (pin Round[A]Pad_1600.000000_um 5 0 -10160)
+      (pin Round[A]Pad_1600.000000_um 6 0 -12700)
+      (pin Round[A]Pad_1600.000000_um 7 0 -15240)
+      (pin Round[A]Pad_1600.000000_um 8 0 -17780)
+      (pin Round[A]Pad_1600.000000_um 9 7620 -17780)
+      (pin Round[A]Pad_1600.000000_um 10 7620 -15240)
+      (pin Round[A]Pad_1600.000000_um 11 7620 -12700)
+      (pin Round[A]Pad_1600.000000_um 12 7620 -10160)
+      (pin Round[A]Pad_1600.000000_um 13 7620 -7620)
+      (pin Round[A]Pad_1600.000000_um 14 7620 -5080)
+      (pin Round[A]Pad_1600.000000_um 15 7620 -2540)
+      (pin Round[A]Pad_1600.000000_um 16 7620 0)
+    )
+    (image Capacitor_THT:C_Disc_D10.0mm_W2.5mm_P5.00mm::2
+      (outline (polygon signal 0  -2745 -1495  -2745 1495  7745 1495  7745 -1495))
+      (outline (path signal 120  7620 1370  7620 -1370))
+      (outline (path signal 120  -2620 1370  7620 1370))
+      (outline (path signal 120  7620 -1370  -2620 -1370))
+      (outline (path signal 120  -2620 -1370  -2620 1370))
+      (outline (path signal 100  -2500 1250  -2500 -1250  7500 -1250  7500 1250  -2500 1250))
+      (pin Round[A]Pad_1600.000000_um 1 0 0)
+      (pin Round[A]Pad_1600.000000_um 2 5000 0)
+    )
+    (image Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal
+      (outline (polygon signal 0  11205 1495  11205 -1495  -1045 -1495  -1045 1495))
+      (outline (path signal 120  1040 0  1810 0))
+      (outline (path signal 120  9120 0  8350 0))
+      (outline (path signal 120  1810 1370  1810 -1370  8350 -1370  8350 1370  1810 1370))
+      (outline (path signal 100  0 0  1930 0))
+      (outline (path signal 100  10160 0  8230 0))
+      (outline (path signal 100  1930 1250  1930 -1250  8230 -1250  8230 1250  1930 1250))
+      (pin Round[A]Pad_1600.000000_um 1 0 0)
+      (pin Round[A]Pad_1600.000000_um 2 10160 0)
+    )
+    (image SilkScreen:thehorseishere
+    )
+    (image Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal::1
+      (outline (polygon signal 0  -1045 1495  11205 1495  11205 -1495  -1045 -1495))
+      (outline (path signal 120  9120 0  8350 0))
+      (outline (path signal 120  1040 0  1810 0))
+      (outline (path signal 120  1810 1370  8350 1370  8350 -1370  1810 -1370  1810 1370))
+      (outline (path signal 100  10160 0  8230 0))
+      (outline (path signal 100  0 0  1930 0))
+      (outline (path signal 100  1930 1250  8230 1250  8230 -1250  1930 -1250  1930 1250))
+      (pin Round[A]Pad_1600.000000_um 1 0 0)
+      (pin Round[A]Pad_1600.000000_um 2 10160 0)
+    )
+    (image Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal::2
+      (outline (polygon signal 0  11205 -1495  -1045 -1495  -1045 1495  11205 1495))
+      (outline (path signal 120  1040 0  1810 0))
+      (outline (path signal 120  9120 0  8350 0))
+      (outline (path signal 120  1810 1370  8350 1370  8350 -1370  1810 -1370  1810 1370))
+      (outline (path signal 100  0 0  1930 0))
+      (outline (path signal 100  10160 0  8230 0))
+      (outline (path signal 100  1930 1250  8230 1250  8230 -1250  1930 -1250  1930 1250))
+      (pin Round[A]Pad_1600.000000_um 1 0 0)
+      (pin Round[A]Pad_1600.000000_um 2 10160 0)
     )
     (image "Display_7Segment:CA56-12SURKWA"
       (outline (polygon signal 0  -2125 -31745  -2125 19045  17365 19045  17365 -31745))
@@ -578,9 +547,448 @@
       (pin Round[A]Pad_1500.000000_um 11 15240 -2540)
       (pin Round[A]Pad_1500.000000_um 12 15240 0)
     )
-    (padstack Round[B]Pad_4700.000000_um
-      (shape (circle B.Cu 4700))
-      (attach off)
+    (image Calibration_Scale:Gauge_10mm_Type3_SilkScreenTop
+      (outline (path signal 150  5001.26 5001.26  5001.26 0))
+      (outline (path signal 150  5001.26 0  5001.26 -5001.26))
+      (outline (path signal 150  5001.26 -5001.26  0 -5001.26))
+      (outline (path signal 150  0 5001.26  5001.26 5001.26))
+      (outline (path signal 150  0 5001.26  -5001.26 5001.26))
+      (outline (path signal 150  0 0  9999.98 0))
+      (outline (path signal 150  0 0  0 9999.98))
+      (outline (path signal 150  0 0  0 -1998.98))
+      (outline (path signal 150  0 0  -1998.98 0))
+      (outline (path signal 150  0 -1998.98  0 -9999.98))
+      (outline (path signal 150  0 -5001.26  -5001.26 -5001.26))
+      (outline (path signal 150  -1998.98 0  -9999.98 0))
+      (outline (path signal 150  -5001.26 5001.26  -5001.26 0))
+      (outline (path signal 150  -5001.26 -5001.26  -5001.26 0))
+      (outline (path signal 150  -9999.98 0  -9980.25 627.904  -9921.13 1253.33  -9822.85 1873.81
+            -9685.81 2486.89  -9510.55 3090.16  -9297.75 3681.24  -9048.25 4257.78
+            -8763.05 4817.53  -8443.26 5358.26  -8090.15 5877.84  -7705.12 6374.23
+            -7289.67 6845.46  -6845.46 7289.67  -6374.23 7705.12  -5877.84 8090.15
+            -5358.26 8443.26  -4817.53 8763.05  -4257.78 9048.25  -3681.24 9297.75
+            -3090.16 9510.55  -2486.89 9685.81  -1873.81 9822.85  -1253.33 9921.13
+            -627.904 9980.25  0 9999.98  627.904 9980.25  1253.33 9921.13
+            1873.81 9822.85  2486.89 9685.81  3090.16 9510.55  3681.24 9297.75
+            4257.78 9048.25  4817.53 8763.05  5358.26 8443.26  5877.84 8090.15
+            6374.23 7705.12  6845.46 7289.67  7289.67 6845.46  7705.12 6374.23
+            8090.15 5877.84  8443.26 5358.26  8763.05 4817.53  9048.25 4257.78
+            9297.75 3681.24  9510.55 3090.16  9685.81 2486.89  9822.85 1873.81
+            9921.13 1253.33  9980.25 627.904  9999.98 0  9980.25 -627.904
+            9921.13 -1253.33  9822.85 -1873.81  9685.81 -2486.89  9510.55 -3090.16
+            9297.75 -3681.24  9048.25 -4257.78  8763.05 -4817.53  8443.26 -5358.26
+            8090.15 -5877.84  7705.12 -6374.23  7289.67 -6845.46  6845.46 -7289.67
+            6374.23 -7705.12  5877.84 -8090.15  5358.26 -8443.26  4817.53 -8763.05
+            4257.78 -9048.25  3681.24 -9297.75  3090.16 -9510.55  2486.89 -9685.81
+            1873.81 -9822.85  1253.33 -9921.13  627.904 -9980.25  0 -9999.98
+            -627.904 -9980.25  -1253.33 -9921.13  -1873.81 -9822.85  -2486.89 -9685.81
+            -3090.16 -9510.55  -3681.24 -9297.75  -4257.78 -9048.25  -4817.53 -8763.05
+            -5358.26 -8443.26  -5877.84 -8090.15  -6374.23 -7705.12  -6845.46 -7289.67
+            -7289.67 -6845.46  -7705.12 -6374.23  -8090.15 -5877.84  -8443.26 -5358.26
+            -8763.05 -4817.53  -9048.25 -4257.78  -9297.75 -3681.24  -9510.55 -3090.16
+            -9685.81 -2486.89  -9822.85 -1873.81  -9921.13 -1253.33  -9980.25 -627.904
+            -9999.98 0))
+      (outline (path signal 150  -5001.26 0  -4981.69 442.012  -4923.13 880.564  -4826.04 1312.22
+            -4691.18 1733.62  -4519.61 2141.44  -4312.66 2532.5  -4071.96 2903.75
+            -3799.39 3252.26  -3497.09 3575.33  -3167.42 3870.41  -2812.95 4135.2
+            -2436.48 4367.63  -2040.93 4565.87  -1629.41 4728.38  -1205.14 4853.89
+            -771.439 4941.4  -331.698 4990.25  110.638 5000.04  552.109 4970.69
+            989.259 4902.44  1418.67 4795.83  1836.97 4651.68  2240.9 4471.13
+            2627.29 4255.58  2993.12 4006.73  3335.52 3726.52  3651.82 3417.14
+            3939.53 3081.02  4196.42 2720.79  4420.46 2339.26  4609.9 1939.43
+            4763.27 1524.41  4879.36 1097.47  4957.26 661.936  4996.36 221.222
+            4996.36 -221.222  4957.26 -661.936  4879.36 -1097.47  4763.27 -1524.41
+            4609.9 -1939.43  4420.46 -2339.26  4196.42 -2720.79  3939.53 -3081.02
+            3651.82 -3417.14  3335.52 -3726.52  2993.12 -4006.73  2627.29 -4255.58
+            2240.9 -4471.13  1836.97 -4651.68  1418.67 -4795.83  989.259 -4902.44
+            552.109 -4970.69  110.638 -5000.04  -331.698 -4990.25  -771.439 -4941.4
+            -1205.14 -4853.89  -1629.41 -4728.38  -2040.93 -4565.87  -2436.48 -4367.63
+            -2812.95 -4135.2  -3167.42 -3870.41  -3497.09 -3575.33  -3799.39 -3252.26
+            -4071.96 -2903.75  -4312.66 -2532.5  -4519.61 -2141.44  -4691.18 -1733.62
+            -4826.04 -1312.22  -4923.13 -880.564  -4981.69 -442.012  -5001.26 0))
+      (outline (path signal 150  -8999.22 0  -8979.54 594.764  -8920.6 1186.93  -8822.66 1773.9
+            -8686.13 2353.12  -8511.62 2922.04  -8299.89 3478.19  -8051.87 4019.13
+            -7768.64 4542.5  -7451.43 5046  -7101.65 5527.44  -6720.81 5984.7
+            -6310.58 6415.8  -5872.76 6818.84  -5409.26 7192.07  -4922.11 7533.85
+            -4413.43 7842.68  -3885.45 8117.22  -3340.49 8356.26  -2780.91 8558.77
+            -2209.18 8723.85  -1627.78 8850.78  -1039.27 8939.01  -446.215 8988.15
+            148.793 8997.99  743.15 8968.48  1334.26 8899.76  1919.53 8792.12
+            2496.41 8646.03  3062.37 8462.14  3614.95 8241.25  4151.71 7984.31
+            4670.32 7692.47  5168.51 7366.98  5644.1 7009.29  6095.01 6620.94
+            6519.26 6203.64  6915.01 5759.22  7280.52 5289.61  7614.2 4796.87
+            7914.58 4283.15  8180.35 3750.71  8410.35 3201.87  8603.58 2639.02
+            8759.18 2064.64  8876.48 1481.22  8954.97 891.333  8994.3 297.545
+            8994.3 -297.545  8954.97 -891.333  8876.48 -1481.22  8759.18 -2064.64
+            8603.58 -2639.02  8410.35 -3201.87  8180.35 -3750.71  7914.58 -4283.15
+            7614.2 -4796.87  7280.52 -5289.61  6915.01 -5759.22  6519.26 -6203.64
+            6095.01 -6620.94  5644.1 -7009.29  5168.51 -7366.98  4670.32 -7692.47
+            4151.71 -7984.31  3614.95 -8241.25  3062.37 -8462.14  2496.41 -8646.03
+            1919.53 -8792.12  1334.26 -8899.76  743.15 -8968.48  148.793 -8997.99
+            -446.215 -8988.15  -1039.27 -8939.01  -1627.78 -8850.78  -2209.18 -8723.85
+            -2780.91 -8558.77  -3340.49 -8356.26  -3885.45 -8117.22  -4413.43 -7842.68
+            -4922.11 -7533.85  -5409.26 -7192.07  -5872.76 -6818.84  -6310.58 -6415.8
+            -6720.81 -5984.7  -7101.65 -5527.44  -7451.43 -5046  -7768.64 -4542.5
+            -8051.87 -4019.13  -8299.89 -3478.19  -8511.62 -2922.04  -8686.13 -2353.12
+            -8822.66 -1773.9  -8920.6 -1186.93  -8979.54 -594.764  -8999.22 0))
+      (outline (path signal 150  -8001 0  -7981.51 558.122  -7923.14 1113.52  -7826.16 1663.5
+            -7691.06 2205.37  -7518.48 2736.5  -7309.28 3254.3  -7064.46 3756.24
+            -6785.23 4239.88  -6472.94 4702.87  -6129.12 5142.94  -5755.44 5557.96
+            -5353.71 5945.9  -4925.91 6304.87  -4474.1 6633.13  -4000.5 6929.07
+            -3507.41 7191.25  -2997.23 7418.4  -2472.45 7609.4  -1935.62 7763.34
+            -1389.36 7879.45  -836.332 7957.17  -279.231 7996.13  279.231 7996.13
+            836.332 7957.17  1389.36 7879.45  1935.62 7763.34  2472.45 7609.4
+            2997.23 7418.4  3507.41 7191.25  4000.5 6929.07  4474.1 6633.13
+            4925.91 6304.87  5353.71 5945.9  5755.44 5557.96  6129.12 5142.94
+            6472.94 4702.87  6785.23 4239.88  7064.46 3756.24  7309.28 3254.3
+            7518.48 2736.5  7691.06 2205.37  7826.16 1663.5  7923.14 1113.52
+            7981.51 558.122  8001 0  7981.51 -558.122  7923.14 -1113.52
+            7826.16 -1663.5  7691.06 -2205.37  7518.48 -2736.5  7309.28 -3254.3
+            7064.46 -3756.24  6785.23 -4239.88  6472.94 -4702.87  6129.12 -5142.94
+            5755.44 -5557.96  5353.71 -5945.9  4925.91 -6304.87  4474.1 -6633.13
+            4000.5 -6929.07  3507.41 -7191.25  2997.23 -7418.4  2472.45 -7609.4
+            1935.62 -7763.34  1389.36 -7879.45  836.332 -7957.17  279.231 -7996.13
+            -279.231 -7996.13  -836.332 -7957.17  -1389.36 -7879.45  -1935.62 -7763.34
+            -2472.45 -7609.4  -2997.23 -7418.4  -3507.41 -7191.25  -4000.5 -6929.07
+            -4474.1 -6633.13  -4925.91 -6304.87  -5353.71 -5945.9  -5755.44 -5557.96
+            -6129.12 -5142.94  -6472.94 -4702.87  -6785.23 -4239.88  -7064.46 -3756.24
+            -7309.28 -3254.3  -7518.48 -2736.5  -7691.06 -2205.37  -7826.16 -1663.5
+            -7923.14 -1113.52  -7981.51 -558.122  -8001 0))
+      (outline (path signal 150  -7000.24 0  -6980.67 523.129  -6922.05 1043.33  -6824.73 1557.7
+            -6689.24 2063.36  -6516.34 2557.47  -6307 3037.29  -6062.39 3500.12
+            -5783.87 3943.38  -5473.01 4364.58  -5131.54 4761.37  -4761.37 5131.54
+            -4364.58 5473.01  -3943.38 5783.87  -3500.12 6062.39  -3037.29 6307
+            -2557.47 6516.34  -2063.36 6689.24  -1557.7 6824.73  -1043.33 6922.05
+            -523.129 6980.67  0 7000.24  523.129 6980.67  1043.33 6922.05
+            1557.7 6824.73  2063.36 6689.24  2557.47 6516.34  3037.29 6307
+            3500.12 6062.39  3943.38 5783.87  4364.58 5473.01  4761.37 5131.54
+            5131.54 4761.37  5473.01 4364.58  5783.87 3943.38  6062.39 3500.12
+            6307 3037.29  6516.34 2557.47  6689.24 2063.36  6824.73 1557.7
+            6922.05 1043.33  6980.67 523.129  7000.24 0  6980.67 -523.129
+            6922.05 -1043.33  6824.73 -1557.7  6689.24 -2063.36  6516.34 -2557.47
+            6307 -3037.29  6062.39 -3500.12  5783.87 -3943.38  5473.01 -4364.58
+            5131.54 -4761.37  4761.37 -5131.54  4364.58 -5473.01  3943.38 -5783.87
+            3500.12 -6062.39  3037.29 -6307  2557.47 -6516.34  2063.36 -6689.24
+            1557.7 -6824.73  1043.33 -6922.05  523.129 -6980.67  0 -7000.24
+            -523.129 -6980.67  -1043.33 -6922.05  -1557.7 -6824.73  -2063.36 -6689.24
+            -2557.47 -6516.34  -3037.29 -6307  -3500.12 -6062.39  -3943.38 -5783.87
+            -4364.58 -5473.01  -4761.37 -5131.54  -5131.54 -4761.37  -5473.01 -4364.58
+            -5783.87 -3943.38  -6062.39 -3500.12  -6307 -3037.29  -6516.34 -2557.47
+            -6689.24 -2063.36  -6824.73 -1557.7  -6922.05 -1043.33  -6980.67 -523.129
+            -7000.24 0))
+      (outline (path signal 150  -5999.48 0  -5980.03 482.758  -5921.79 962.384  -5825.15 1435.77
+            -5690.73 1899.84  -5519.4 2351.6  -5312.28 2788.1  -5070.7 3206.52
+            -4796.24 3604.14  -4490.68 3978.39  -4155.99 4326.84  -3794.34 4647.23
+            -3408.09 4937.48  -2999.74 5195.7  -2571.93 5420.23  -2127.45 5609.61
+            -1669.16 5762.61  -1200.05 5878.23  -723.157 5955.74  -241.575 5994.61
+            241.575 5994.61  723.157 5955.74  1200.05 5878.23  1669.16 5762.61
+            2127.45 5609.61  2571.93 5420.23  2999.74 5195.7  3408.09 4937.48
+            3794.34 4647.23  4155.99 4326.84  4490.68 3978.39  4796.24 3604.14
+            5070.7 3206.52  5312.28 2788.1  5519.4 2351.6  5690.73 1899.84
+            5825.15 1435.77  5921.79 962.384  5980.03 482.758  5999.48 0
+            5980.03 -482.758  5921.79 -962.384  5825.15 -1435.77  5690.73 -1899.84
+            5519.4 -2351.6  5312.28 -2788.1  5070.7 -3206.52  4796.24 -3604.14
+            4490.68 -3978.39  4155.99 -4326.84  3794.34 -4647.23  3408.09 -4937.48
+            2999.74 -5195.7  2571.93 -5420.23  2127.45 -5609.61  1669.16 -5762.61
+            1200.05 -5878.23  723.157 -5955.74  241.575 -5994.61  -241.575 -5994.61
+            -723.157 -5955.74  -1200.05 -5878.23  -1669.16 -5762.61  -2127.45 -5609.61
+            -2571.93 -5420.23  -2999.74 -5195.7  -3408.09 -4937.48  -3794.34 -4647.23
+            -4155.99 -4326.84  -4490.68 -3978.39  -4796.24 -3604.14  -5070.7 -3206.52
+            -5312.28 -2788.1  -5519.4 -2351.6  -5690.73 -1899.84  -5825.15 -1435.77
+            -5921.79 -962.384  -5980.03 -482.758  -5999.48 0))
+      (outline (path signal 150  -4000.5 0  -3981.24 392.118  -3923.63 780.459  -3828.24 1161.28
+            -3695.98 1530.92  -3528.13 1885.82  -3326.29 2222.56  -3092.43 2537.89
+            -2828.78 2828.78  -2537.89 3092.43  -2222.56 3326.29  -1885.82 3528.13
+            -1530.92 3695.98  -1161.28 3828.24  -780.459 3923.63  -392.118 3981.24
+            0 4000.5  392.118 3981.24  780.459 3923.63  1161.28 3828.24
+            1530.92 3695.98  1885.82 3528.13  2222.56 3326.29  2537.89 3092.43
+            2828.78 2828.78  3092.43 2537.89  3326.29 2222.56  3528.13 1885.82
+            3695.98 1530.92  3828.24 1161.28  3923.63 780.459  3981.24 392.118
+            4000.5 0  3981.24 -392.118  3923.63 -780.459  3828.24 -1161.28
+            3695.98 -1530.92  3528.13 -1885.82  3326.29 -2222.56  3092.43 -2537.89
+            2828.78 -2828.78  2537.89 -3092.43  2222.56 -3326.29  1885.82 -3528.13
+            1530.92 -3695.98  1161.28 -3828.24  780.459 -3923.63  392.118 -3981.24
+            0 -4000.5  -392.118 -3981.24  -780.459 -3923.63  -1161.28 -3828.24
+            -1530.92 -3695.98  -1885.82 -3528.13  -2222.56 -3326.29  -2537.89 -3092.43
+            -2828.78 -2828.78  -3092.43 -2537.89  -3326.29 -2222.56  -3528.13 -1885.82
+            -3695.98 -1530.92  -3828.24 -1161.28  -3923.63 -780.459  -3981.24 -392.118
+            -4000.5 0))
+      (outline (path signal 150  -2999.74 0  -2980.19 341.945  -2921.78 679.431  -2825.29 1008.06
+            -2691.96 1323.55  -2523.54 1621.78  -2322.22 1898.87  -2090.63 2151.21
+            -1831.79 2375.5  -1549.06 2568.82  -1246.14 2728.66  -926.971 2852.92
+            -595.72 2939.99  -256.703 2988.74  85.661 2998.52  426.908 2969.21
+            762.589 2901.19  1088.33 2795.35  1399.88 2653.07  1693.18 2476.2
+            1964.41 2267.05  2210.03 2028.35  2426.84 1763.2  2612.01 1475.07
+            2763.13 1167.71  2878.23 845.124  2955.8 511.522  2994.85 171.252
+            2994.85 -171.252  2955.8 -511.522  2878.23 -845.124  2763.13 -1167.71
+            2612.01 -1475.07  2426.84 -1763.2  2210.03 -2028.35  1964.41 -2267.05
+            1693.18 -2476.2  1399.88 -2653.07  1088.33 -2795.35  762.589 -2901.19
+            426.908 -2969.21  85.661 -2998.52  -256.703 -2988.74  -595.72 -2939.99
+            -926.971 -2852.92  -1246.14 -2728.66  -1549.06 -2568.82  -1831.79 -2375.5
+            -2090.63 -2151.21  -2322.22 -1898.87  -2523.54 -1621.78  -2691.96 -1323.55
+            -2825.29 -1008.06  -2921.78 -679.431  -2980.19 -341.945  -2999.74 0))
+      (outline (path signal 150  -1998.98 0  -1979.53 278.204  -1921.54 550.994  -1826.16 813.058
+            -1695.23 1059.3  -1531.31 1284.92  -1337.58 1485.53  -1117.82 1657.23
+            -876.295 1796.67  -617.719 1901.14  -347.119 1968.61  -69.763 1997.76
+            208.95 1988.03  483.597 1939.6  748.831 1853.42  999.49 1731.17
+            1230.69 1575.22  1437.95 1388.61  1617.21 1174.97  1764.99 938.464
+            1878.43 683.691  1955.3 415.611  1994.11 139.442  1994.11 -139.442
+            1955.3 -415.611  1878.43 -683.691  1764.99 -938.464  1617.21 -1174.97
+            1437.95 -1388.61  1230.69 -1575.22  999.49 -1731.17  748.831 -1853.42
+            483.597 -1939.6  208.95 -1988.03  -69.763 -1997.76  -347.119 -1968.61
+            -617.719 -1901.14  -876.295 -1796.67  -1117.82 -1657.23  -1337.58 -1485.53
+            -1531.31 -1284.92  -1695.23 -1059.3  -1826.16 -813.058  -1921.54 -550.994
+            -1979.53 -278.204  -1998.98 0))
+      (outline (path signal 150  -1000.76 0  -981.531 195.239  -924.582 382.974  -832.102 555.992
+            -707.644 707.644  -555.992 832.102  -382.974 924.582  -195.239 981.531
+            0 1000.76  195.239 981.531  382.974 924.582  555.992 832.102
+            707.644 707.644  832.102 555.992  924.582 382.974  981.531 195.239
+            1000.76 0  981.531 -195.239  924.582 -382.974  832.102 -555.992
+            707.644 -707.644  555.992 -832.102  382.974 -924.582  195.239 -981.531
+            0 -1000.76  -195.239 -981.531  -382.974 -924.582  -555.992 -832.102
+            -707.644 -707.644  -832.102 -555.992  -924.582 -382.974  -981.531 -195.239
+            -1000.76 0))
+    )
+    (image "Symbol:Symbol_GNU-Logo_SilkscreenTop"
+      (outline (path signal 150  5199.38 -5250.18  5199.38 -6850.38))
+      (outline (path signal 150  5199.38 -6850.38  5900.42 -6850.38))
+      (outline (path signal 150  4549.14 -5900.42  4249.42 -6050.28))
+      (outline (path signal 150  4450.08 -5499.1  4549.14 -5900.42))
+      (outline (path signal 150  4249.42 2649.22  4249.42 2199.64))
+      (outline (path signal 150  4249.42 2199.64  4150.36 1800.86))
+      (outline (path signal 150  4249.42 -6050.28  3749.04 -5999.48))
+      (outline (path signal 150  4201.16 -5300.98  4450.08 -5499.1))
+      (outline (path signal 150  4150.36 1998.98  2900.68 2700.02))
+      (outline (path signal 150  4150.36 1800.86  3898.9 1249.68))
+      (outline (path signal 150  4048.76 3200.4  4249.42 2649.22))
+      (outline (path signal 150  4048.76 3149.6  2301.24 2948.94))
+      (outline (path signal 150  3898.9 1249.68  3449.32 850.9))
+      (outline (path signal 150  3649.98 -5349.24  4201.16 -5300.98))
+      (outline (path signal 150  3649.98 -6799.58  3649.98 -5349.24))
+      (outline (path signal 150  3599.18 3500.12  4048.76 3200.4))
+      (outline (path signal 150  3599.18 1150.62  3149.6 2250.44))
+      (outline (path signal 150  3449.32 850.9  2900.68 449.58))
+      (outline (path signal 150  3149.6 3749.04  3599.18 3500.12))
+      (outline (path signal 150  3149.6 2250.44  4150.36 1998.98))
+      (outline (path signal 150  3098.8 749.3  2849.88 1849.12))
+      (outline (path signal 150  2999.74 -6200.14  2700.02 -6200.14))
+      (outline (path signal 150  2999.74 -6700.52  2999.74 -6200.14))
+      (outline (path signal 150  2948.94 2049.78  2649.22 1800.86))
+      (outline (path signal 150  2948.94 -5400.04  2700.02 -5300.98))
+      (outline (path signal 150  2900.68 2700.02  4048.76 3149.6))
+      (outline (path signal 150  2900.68 2349.5  2948.94 2049.78))
+      (outline (path signal 150  2900.68 -200.66  2301.24 -299.72))
+      (outline (path signal 150  2849.88 1849.12  3599.18 1150.62))
+      (outline (path signal 150  2799.08 3649.98  1651 2948.94))
+      (outline (path signal 150  2700.02 3700.78  3149.6 3749.04))
+      (outline (path signal 150  2700.02 2750.82  2900.68 2349.5))
+      (outline (path signal 150  2700.02 -5300.98  2400.3 -5349.24))
+      (outline (path signal 150  2649.22 1800.86  2349.5 1750.06))
+      (outline (path signal 150  2600.96 449.58  2900.68 -200.66))
+      (outline (path signal 150  2550.16 -6799.58  2999.74 -6700.52))
+      (outline (path signal 150  2400.3 -5349.24  2100.58 -5699.76))
+      (outline (path signal 150  2349.5 2799.08  2700.02 2750.82))
+      (outline (path signal 150  2349.5 1750.06  1998.98 1899.92))
+      (outline (path signal 150  2301.24 2948.94  2799.08 3649.98))
+      (outline (path signal 150  2301.24 -299.72  1849.12 99.06))
+      (outline (path signal 150  2301.24 -850.9  1800.86 -1849.12))
+      (outline (path signal 150  2199.64 3449.32  2700.02 3700.78))
+      (outline (path signal 150  2199.64 -6649.72  2550.16 -6799.58))
+      (outline (path signal 150  2148.84 -701.04  2301.24 -850.9))
+      (outline (path signal 150  2100.58 -5699.76  2049.78 -6200.14))
+      (outline (path signal 150  2049.78 -6200.14  2199.64 -6649.72))
+      (outline (path signal 150  1998.98 1899.92  1549.4 2199.64))
+      (outline (path signal 150  1899.92 2799.08  2349.5 2799.08))
+      (outline (path signal 150  1899.92 1549.4  2600.96 449.58))
+      (outline (path signal 150  1849.12 650.24  1750.06 398.78))
+      (outline (path signal 150  1800.86 1600.2  3098.8 749.3))
+      (outline (path signal 150  1800.86 -1849.12  1651 -1849.12))
+      (outline (path signal 150  1800.86 -2550.16  1198.88 -2649.22))
+      (outline (path signal 150  1750.06 3350.26  2199.64 3449.32))
+      (outline (path signal 150  1750.06 850.9  1849.12 650.24))
+      (outline (path signal 150  1750.06 398.78  1300.48 500.38))
+      (outline (path signal 150  1750.06 0  1699.26 -650.24))
+      (outline (path signal 150  1750.06 -701.04  2148.84 -701.04))
+      (outline (path signal 150  1750.06 -1249.68  1651 -1399.54))
+      (outline (path signal 150  1750.06 -3050.54  1549.4 -3098.8))
+      (outline (path signal 150  1699.26 1800.86  1899.92 1549.4))
+      (outline (path signal 150  1651 -1849.12  1249.68 -1950.72))
+      (outline (path signal 150  1600.2 -701.04  1800.86 -701.04))
+      (outline (path signal 150  1549.4 2900.68  1899.92 2799.08))
+      (outline (path signal 150  1549.4 2199.64  1300.48 2400.3))
+      (outline (path signal 150  1549.4 -3098.8  1000.76 -3200.4))
+      (outline (path signal 150  1549.4 -4300.22  1450.34 -4599.94))
+      (outline (path signal 150  1501.14 -3050.54  1750.06 -3050.54))
+      (outline (path signal 150  1450.34 -3949.7  1549.4 -4300.22))
+      (outline (path signal 150  1450.34 -4599.94  1300.48 -4899.66))
+      (outline (path signal 150  1399.54 1800.86  1800.86 1600.2))
+      (outline (path signal 150  1399.54 -800.1  1600.2 -701.04))
+      (outline (path signal 150  1399.54 -2301.24  1750.06 -2499.36))
+      (outline (path signal 150  1348.74 949.96  1750.06 850.9))
+      (outline (path signal 150  1300.48 2400.3  1000.76 2550.16))
+      (outline (path signal 150  1300.48 -4899.66  1348.74 -4899.66))
+      (outline (path signal 150  1249.68 -800.1  1399.54 -800.1))
+      (outline (path signal 150  1249.68 -1950.72  1399.54 -2301.24))
+      (outline (path signal 150  1249.68 -2948.94  1501.14 -3050.54))
+      (outline (path signal 150  1198.88 599.44  1348.74 949.96))
+      (outline (path signal 150  1198.88 -2649.22  749.3 -2600.96))
+      (outline (path signal 150  1198.88 -3749.04  1450.34 -3949.7))
+      (outline (path signal 150  1150.62 3599.18  1750.06 3350.26))
+      (outline (path signal 150  1099.82 3500.12  1549.4 2900.68))
+      (outline (path signal 150  1099.82 2100.58  1699.26 1800.86))
+      (outline (path signal 150  1099.82 -650.24  1249.68 -800.1))
+      (outline (path signal 150  1000.76 2550.16  599.44 2550.16))
+      (outline (path signal 150  1000.76 -500.38  1099.82 -650.24))
+      (outline (path signal 150  1000.76 -2900.68  1249.68 -2900.68))
+      (outline (path signal 150  1000.76 -3200.4  949.96 -3350.26))
+      (outline (path signal 150  1000.76 -3550.92  1198.88 -3749.04))
+      (outline (path signal 150  949.96 -3350.26  1000.76 -3550.92))
+      (outline (path signal 150  949.96 -4249.42  899.16 -4699))
+      (outline (path signal 150  899.16 -1150.62  449.58 -800.1))
+      (outline (path signal 150  899.16 -4699  749.3 -5100.32))
+      (outline (path signal 150  850.9 2301.24  1099.82 2250.44))
+      (outline (path signal 150  850.9 -299.72  949.96 -449.58))
+      (outline (path signal 150  850.9 -449.58  551.18 -299.72))
+      (outline (path signal 150  749.3 1998.98  1399.54 1800.86))
+      (outline (path signal 150  749.3 -1399.54  899.16 -1150.62))
+      (outline (path signal 150  749.3 -2600.96  248.92 -2550.16))
+      (outline (path signal 150  749.3 -5100.32  899.16 -5349.24))
+      (outline (path signal 150  701.04 99.06  850.9 -299.72))
+      (outline (path signal 150  650.24 2199.64  1099.82 2100.58))
+      (outline (path signal 150  650.24 551.18  701.04 99.06))
+      (outline (path signal 150  650.24 -1501.14  749.3 -1399.54))
+      (outline (path signal 150  599.44 2550.16  99.06 2301.24))
+      (outline (path signal 150  599.44 -2649.22  1000.76 -2900.68))
+      (outline (path signal 150  551.18 -299.72  248.92 -299.72))
+      (outline (path signal 150  551.18 -4048.76  949.96 -4249.42))
+      (outline (path signal 150  449.58 -800.1  50.8 -949.96))
+      (outline (path signal 150  449.58 -3299.46  248.92 -3749.04))
+      (outline (path signal 150  398.78 1699.26  650.24 2049.78))
+      (outline (path signal 150  350.52 -1501.14  650.24 -1501.14))
+      (outline (path signal 150  248.92 -299.72  99.06 -299.72))
+      (outline (path signal 150  248.92 -2550.16  -200.66 -2400.3))
+      (outline (path signal 150  248.92 -3749.04  551.18 -4048.76))
+      (outline (path signal 150  200.66 2049.78  650.24 2199.64))
+      (outline (path signal 150  200.66 -4699  149.86 -5001.26))
+      (outline (path signal 150  149.86 -5001.26  99.06 -5199.38))
+      (outline (path signal 150  149.86 -5750.56  350.52 -5951.22))
+      (outline (path signal 150  99.06 2301.24  -99.06 2349.5))
+      (outline (path signal 150  99.06 -299.72  -99.06 -398.78))
+      (outline (path signal 150  99.06 -1348.74  350.52 -1501.14))
+      (outline (path signal 150  99.06 -5199.38  149.86 -5750.56))
+      (outline (path signal 150  50.8 449.58  -299.72 599.44))
+      (outline (path signal 150  50.8 -949.96  99.06 -1348.74))
+      (outline (path signal 150  50.8 -4500.88  200.66 -4699))
+      (outline (path signal 150  0 1549.4  398.78 1699.26))
+      (outline (path signal 150  -99.06 2349.5  -398.78 2499.36))
+      (outline (path signal 150  -99.06 -398.78  -299.72 -449.58))
+      (outline (path signal 150  -149.86 -3700.78  -299.72 -4099.56))
+      (outline (path signal 150  -200.66 2148.84  200.66 2049.78))
+      (outline (path signal 150  -200.66 -2400.3  -350.52 -2199.64))
+      (outline (path signal 150  -200.66 -4300.22  50.8 -4500.88))
+      (outline (path signal 150  -299.72 599.44  -749.3 701.04))
+      (outline (path signal 150  -299.72 -4099.56  -200.66 -4300.22))
+      (outline (path signal 150  -350.52 -2199.64  -551.18 -1849.12))
+      (outline (path signal 150  -398.78 2499.36  -899.16 2600.96))
+      (outline (path signal 150  -398.78 200.66  0 398.78))
+      (outline (path signal 150  -551.18 -1849.12  -701.04 -1348.74))
+      (outline (path signal 150  -599.44 -5049.52  -1000.76 -5151.12))
+      (outline (path signal 150  -599.44 -5999.48  -650.24 -6101.08))
+      (outline (path signal 150  -650.24 2349.5  -200.66 2148.84))
+      (outline (path signal 150  -650.24 -5499.1  -701.04 -5798.82))
+      (outline (path signal 150  -701.04 -1348.74  -850.9 -1099.82))
+      (outline (path signal 150  -701.04 -4749.8  -599.44 -5049.52))
+      (outline (path signal 150  -701.04 -5798.82  -650.24 -5951.22))
+      (outline (path signal 150  -749.3 701.04  -1000.76 449.58))
+      (outline (path signal 150  -800.1 2199.64  -449.58 2199.64))
+      (outline (path signal 150  -800.1 200.66  -398.78 200.66))
+      (outline (path signal 150  -850.9 3700.78  -1249.68 3550.92))
+      (outline (path signal 150  -850.9 -1099.82  -1150.62 -1049.02))
+      (outline (path signal 150  -899.16 2600.96  -1399.54 2550.16))
+      (outline (path signal 150  -899.16 -4351.02  -701.04 -4749.8))
+      (outline (path signal 150  -1000.76 449.58  -800.1 200.66))
+      (outline (path signal 150  -1000.76 -5151.12  -650.24 -5499.1))
+      (outline (path signal 150  -1049.02 3350.26  -850.9 3700.78))
+      (outline (path signal 150  -1198.88 2301.24  -650.24 2349.5))
+      (outline (path signal 150  -1198.88 -3098.8  -1399.54 -3799.84))
+      (outline (path signal 150  -1249.68 3550.92  -1899.92 3599.18))
+      (outline (path signal 150  -1399.54 2550.16  -1998.98 2148.84))
+      (outline (path signal 150  -1399.54 -3799.84  -850.9 -4249.42))
+      (outline (path signal 150  -1450.34 749.3  -850.9 1300.48))
+      (outline (path signal 150  -1549.4 1849.12  -800.1 2199.64))
+      (outline (path signal 150  -1549.4 -2049.78  -1750.06 -2700.02))
+      (outline (path signal 150  -1600.2 3098.8  -1049.02 3350.26))
+      (outline (path signal 150  -1600.2 -200.66  -1450.34 749.3))
+      (outline (path signal 150  -1750.06 -2700.02  -1198.88 -3098.8))
+      (outline (path signal 150  -1750.06 -4000.5  -1549.4 -3949.7))
+      (outline (path signal 150  -1800.86 1849.12  -1198.88 2301.24))
+      (outline (path signal 150  -1849.12 -4000.5  -2100.58 -3799.84))
+      (outline (path signal 150  -1899.92 3599.18  -2849.88 3749.04))
+      (outline (path signal 150  -1899.92 -1300.48  -1998.98 -1750.06))
+      (outline (path signal 150  -1950.72 3149.6  -1600.2 3098.8))
+      (outline (path signal 150  -1998.98 2148.84  -2451.1 1699.26))
+      (outline (path signal 150  -1998.98 -1750.06  -1549.4 -2049.78))
+      (outline (path signal 150  -2049.78 1549.4  -1549.4 1849.12))
+      (outline (path signal 150  -2100.58 -551.18  -1600.2 -200.66))
+      (outline (path signal 150  -2100.58 -3799.84  -2250.44 -3599.18))
+      (outline (path signal 150  -2199.64 -850.9  -1899.92 -1300.48))
+      (outline (path signal 150  -2250.44 -3599.18  -2499.36 -3350.26))
+      (outline (path signal 150  -2349.5 -6449.06  -2349.5 -5349.24))
+      (outline (path signal 150  -2451.1 1699.26  -2799.08 1300.48))
+      (outline (path signal 150  -2451.1 -6748.78  -2349.5 -6449.06))
+      (outline (path signal 150  -2499.36 1198.88  -1800.86 1849.12))
+      (outline (path signal 150  -2499.36 -3350.26  -2550.16 -3050.54))
+      (outline (path signal 150  -2550.16 -3050.54  -2649.22 -2649.22))
+      (outline (path signal 150  -2600.96 2999.74  -1950.72 3149.6))
+      (outline (path signal 150  -2649.22 -2649.22  -2700.02 -2250.44))
+      (outline (path signal 150  -2700.02 -2250.44  -2750.82 -1849.12))
+      (outline (path signal 150  -2750.82 3050.54  -2799.08 3700.78))
+      (outline (path signal 150  -2750.82 1150.62  -3749.04 350.52))
+      (outline (path signal 150  -2750.82 -1348.74  -2750.82 -850.9))
+      (outline (path signal 150  -2750.82 -1849.12  -2750.82 -1348.74))
+      (outline (path signal 150  -2750.82 -6901.18  -2451.1 -6748.78))
+      (outline (path signal 150  -2799.08 3700.78  -1699.26 3200.4))
+      (outline (path signal 150  -2799.08 1300.48  -3251.2 1450.34))
+      (outline (path signal 150  -2849.88 3749.04  -3251.2 3700.78))
+      (outline (path signal 150  -2999.74 248.92  -2999.74 -350.52))
+      (outline (path signal 150  -2999.74 -350.52  -3500.12 -1099.82))
+      (outline (path signal 150  -3050.54 2849.88  -2600.96 2999.74))
+      (outline (path signal 150  -3098.8 -6748.78  -2750.82 -6901.18))
+      (outline (path signal 150  -3251.2 3700.78  -3599.18 3550.92))
+      (outline (path signal 150  -3251.2 1450.34  -3449.32 1950.72))
+      (outline (path signal 150  -3251.2 0  -2499.36 1198.88))
+      (outline (path signal 150  -3251.2 -5349.24  -3251.2 -6499.86))
+      (outline (path signal 150  -3251.2 -6499.86  -3098.8 -6748.78))
+      (outline (path signal 150  -3299.46 2799.08  -3799.84 3299.46))
+      (outline (path signal 150  -3299.46 1501.14  -4249.42 701.04))
+      (outline (path signal 150  -3350.26 2600.96  -3050.54 2849.88))
+      (outline (path signal 150  -3401.06 2148.84  -4549.14 2400.3))
+      (outline (path signal 150  -3449.32 1950.72  -3350.26 2600.96))
+      (outline (path signal 150  -3500.12 -1099.82  -2100.58 -551.18))
+      (outline (path signal 150  -3550.92 1998.98  -4599.94 1348.74))
+      (outline (path signal 150  -3599.18 3550.92  -4201.16 3149.6))
+      (outline (path signal 150  -3749.04 350.52  -3299.46 1501.14))
+      (outline (path signal 150  -3799.84 3299.46  -2750.82 3050.54))
+      (outline (path signal 150  -3898.9 248.92  -3251.2 0))
+      (outline (path signal 150  -3949.7 -6850.38  -3949.7 -5349.24))
+      (outline (path signal 150  -4201.16 3149.6  -4650.74 2349.5))
+      (outline (path signal 150  -4249.42 701.04  -3550.92 1998.98))
+      (outline (path signal 150  -4450.08 749.3  -3898.9 248.92))
+      (outline (path signal 150  -4549.14 2400.3  -3299.46 2799.08))
+      (outline (path signal 150  -4599.94 1348.74  -4699 1800.86))
+      (outline (path signal 150  -4650.74 2349.5  -4749.8 1651))
+      (outline (path signal 150  -4699 1800.86  -3401.06 2148.84))
+      (outline (path signal 150  -4749.8 1651  -4450.08 749.3))
+      (outline (path signal 150  -4800.6 -5349.24  -3949.7 -6850.38))
+      (outline (path signal 150  -4800.6 -6901.18  -4800.6 -5349.24))
+      (outline (path signal 150  -5499.1 -6299.2  -5750.56 -6200.14))
+      (outline (path signal 150  -5549.9 -5400.04  -5750.56 -5300.98))
+      (outline (path signal 150  -5549.9 -6850.38  -5499.1 -6299.2))
+      (outline (path signal 150  -5750.56 -5300.98  -6200.14 -5450.84))
+      (outline (path signal 150  -5951.22 -6850.38  -5549.9 -6850.38))
+      (outline (path signal 150  -6200.14 -5450.84  -6400.8 -5849.62))
+      (outline (path signal 150  -6250.94 -6700.52  -5951.22 -6850.38))
+      (outline (path signal 150  -6400.8 -5849.62  -6400.8 -6299.2))
+      (outline (path signal 150  -6400.8 -6299.2  -6250.94 -6700.52))
     )
     (padstack Round[A]Pad_1400.000000_um
       (shape (circle F.Cu 1400))
@@ -605,15 +1013,6 @@
     (padstack Round[A]Pad_2000.000000_um
       (shape (circle F.Cu 2000))
       (shape (circle B.Cu 2000))
-      (attach off)
-    )
-    (padstack Round[A]Pad_3100.000000_um
-      (shape (circle F.Cu 3100))
-      (shape (circle B.Cu 3100))
-      (attach off)
-    )
-    (padstack Round[T]Pad_4700.000000_um
-      (shape (circle F.Cu 4700))
       (attach off)
     )
     (padstack Oval[A]Pad_1740.000000x2190.000000_um
@@ -669,30 +1068,29 @@
   )
   (network
     (net /RST
-      (pins R6-2 SW2-2 SW2-2@1 C6-1 U1-1 J1-6)
+      (pins U1-1 J1-6 C6-1 SW2-2 SW2-2@1 R6-2)
     )
     (net /RCLK
-      (pins U4-12 U3-12 U1-2 J1-4)
+      (pins U1-2 J1-4 U3-12 U4-12)
     )
     (net /SRCLR
-      (pins U4-10 U3-10 U1-3 J1-3)
+      (pins U1-3 J1-3 U3-10 U4-10)
     )
     (net GND
-      (pins H3-1 H3-1@1 H3-1@2 C2-2 C3-2 U4-13 U4-8 U3-13 U3-8 R5-2 C5-2 SW2-1 SW2-1@1
-        C6-2 C1-1 U1-4 TP1-2 J2-2 C4-2 H1-1 H1-1@1 H1-1@2 H4-1 H4-1@1 H4-1@2 H2-1
-        H2-1@1 H2-1@2)
+      (pins U1-4 TP1-2 C1-1 C6-2 J2-2 C4-2 U3-8 U3-13 U4-8 U4-13 SW2-1 SW2-1@1 C2-2
+        C5-2 C3-2 R5-2)
     )
     (net /DATA
-      (pins U3-14 U1-5 J1-1)
+      (pins U1-5 J1-1 U3-14)
     )
     (net /SRCLK
-      (pins U4-11 U3-11 U1-6 J1-2)
+      (pins U1-6 J1-2 U3-11 U4-11)
     )
     (net /MODE
-      (pins R5-1 C5-1 SW1-1 SW1-1@1 U1-7 J1-5)
+      (pins U1-7 J1-5 SW1-1 SW1-1@1 C5-1 R5-1)
     )
     (net VCC
-      (pins C2-1 C3-1 U4-16 U3-16 R6-1 SW1-2 SW1-2@1 C1-2 U1-8 TP1-1 J2-1 C4-1)
+      (pins U1-8 TP1-1 SW1-2 SW1-2@1 C1-2 J2-1 C4-1 U3-16 U4-16 C2-1 C3-1 R6-1)
     )
     (net /QB
       (pins U3-1 U2-7)
@@ -713,19 +1111,19 @@
       (pins U3-6 U2-5)
     )
     (net /D1
-      (pins R1-2 U3-7)
+      (pins U3-7 R1-2)
     )
     (net "Net-(U3-QH')"
-      (pins U4-14 U3-9)
+      (pins U3-9 U4-14)
     )
     (net /QA
       (pins U3-15 U2-11)
     )
     (net /D3
-      (pins R3-2 U4-1)
+      (pins U4-1 R3-2)
     )
     (net /D4
-      (pins R4-2 U4-2)
+      (pins U4-2 R4-2)
     )
     (net "unconnected-(U4-QD-Pad3)"
       (pins U4-3)
@@ -746,7 +1144,7 @@
       (pins U4-9)
     )
     (net /D2
-      (pins R2-2 U4-15)
+      (pins U4-15 R2-2)
     )
     (net "Net-(U2-CC2)"
       (pins R2-1 U2-9)
@@ -778,158 +1176,350 @@
     )
   )
   (wiring
-    (wire (path F.Cu 200  167630 -110239  165999 -111870  165705 -111870  165536 -111702
-            164644 -111702  164365 -111980  157810 -111980  156343 -110513
-            147745 -110513  147640 -110618)(net /SRCLK)(type route))
-    (wire (path F.Cu 200  165090 -110239  164011 -110239  161523 -107750  148930 -107750
-            147640 -109040)(net /DATA)(type route))
-    (wire (path B.Cu 200  152984 -104220  150804 -106400  134995 -106400  134710 -106685)(net /D3)(type route))
-    (wire (path F.Cu 200  126440 -126370  127880 -127810  140850 -127810  142275 -126385)(net /MODE)(type route))
-    (wire (path F.Cu 200  158700 -126370  157220 -127850  143740 -127850  142275 -126385)(net /MODE)(type route))
-    (wire (path B.Cu 400  134710 -102075  130780 -106005  130780 -115565  132115 -116900)(net VCC)(type route))
     (wire (path B.Cu 200  150495 -91570.8  152984 -94060)(net "Net-(U2-CC3)")(type route))
+    (wire (path B.Cu 200  148217 -72132.4  146253 -72132.4)(net "Net-(U2-CC3)")(type route))
     (wire (path B.Cu 200  150495 -86602  150495 -91570.8)(net "Net-(U2-CC3)")(type route))
     (wire (path B.Cu 200  145685 -81792.7  150495 -86602)(net "Net-(U2-CC3)")(type route))
     (wire (path B.Cu 200  145685 -72699.9  145685 -81792.7)(net "Net-(U2-CC3)")(type route))
-    (wire (path B.Cu 200  146253 -72132.4  145685 -72699.9)(net "Net-(U2-CC3)")(type route))
-    (wire (path B.Cu 200  148217 -72132.4  146253 -72132.4)(net "Net-(U2-CC3)")(type route))
     (wire (path B.Cu 200  149225 -73140  148217 -72132.4)(net "Net-(U2-CC3)")(type route))
+    (wire (path B.Cu 200  146253 -72132.4  145685 -72699.9)(net "Net-(U2-CC3)")(type route))
+    (wire (path B.Cu 200  149225 -73140  149225 -73140)(net "Net-(U2-CC3)")(type route))
     (wire (path F.Cu 200  151765 -91029.2  148734 -94060)(net "Net-(U2-CC4)")(type route))
     (wire (path F.Cu 200  151765 -88380  151765 -91029.2)(net "Net-(U2-CC4)")(type route))
+    (wire (path F.Cu 200  151765 -88380  151765 -88380)(net "Net-(U2-CC4)")(type route))
+    (wire (path F.Cu 200  153269 -91208.5  153269 -94060)(net "Net-(U2-CC4)")(type route))
+    (wire (path F.Cu 200  151765 -89704.6  153269 -91208.5)(net "Net-(U2-CC4)")(type route))
+    (wire (path B.Cu 200  139065 -73140  142875 -76950.1)(net "Net-(U2-CC1)")(type route))
     (wire (path B.Cu 200  142875 -92450.9  144484 -94060)(net "Net-(U2-CC1)")(type route))
     (wire (path B.Cu 200  142875 -76950.1  142875 -92450.9)(net "Net-(U2-CC1)")(type route))
-    (wire (path B.Cu 200  139065 -73140  142875 -76950.1)(net "Net-(U2-CC1)")(type route))
+    (wire (path B.Cu 200  139065 -73140  139065 -73140)(net "Net-(U2-CC1)")(type route))
+    (wire (path B.Cu 200  149019 -94060  144484 -94060)(net "Net-(U2-CC1)")(type route))
     (wire (path B.Cu 200  157234 -83689.2  157234 -94060)(net "Net-(U2-CC2)")(type route))
     (wire (path B.Cu 200  146685 -73140  157234 -83689.2)(net "Net-(U2-CC2)")(type route))
+    (wire (path B.Cu 200  146685 -73140  146685 -73140)(net "Net-(U2-CC2)")(type route))
+    (wire (path B.Cu 200  160338 -94060  161769 -94060)(net "Net-(U2-CC2)")(type route))
+    (wire (path B.Cu 200  157234 -90955.9  160338 -94060)(net "Net-(U2-CC2)")(type route))
     (wire (path B.Cu 200  153764 -107690  157234 -104220)(net /D2)(type route))
     (wire (path B.Cu 200  146020 -107690  153764 -107690)(net /D2)(type route))
-    (wire (path B.Cu 200  143970 -109740  146020 -107690)(net /D2)(type route))
-    (wire (path B.Cu 200  136735 -109740  143970 -109740)(net /D2)(type route))
-    (wire (path B.Cu 200  132170 -114305  136735 -109740)(net /D2)(type route))
-    (wire (path B.Cu 200  147513 -105441  148734 -104220)(net /D4)(type route))
+    (wire (path B.Cu 200  136535 -109940  143770 -109940)(net /D2)(type route))
+    (wire (path B.Cu 200  132170 -114305  136535 -109940)(net /D2)(type route))
+    (wire (path B.Cu 200  143770 -109940  146020 -107690)(net /D2)(type route))
+    (wire (path B.Cu 200  135225 -112335  136755 -113865)(net /D2)(type route))
+    (wire (path B.Cu 200  134140 -112335  135225 -112335)(net /D2)(type route))
+    (wire (path B.Cu 200  160740 -103191  161769 -104220)(net /D2)(type route))
+    (wire (path B.Cu 200  157060 -103191  160740 -103191)(net /D2)(type route))
+    (wire (path B.Cu 200  156210 -104042  157060 -103191)(net /D2)(type route))
+    (wire (path B.Cu 200  156210 -105244  156210 -104042)(net /D2)(type route))
     (wire (path B.Cu 200  133414 -105441  147513 -105441)(net /D4)(type route))
     (wire (path B.Cu 200  132170 -106685  133414 -105441)(net /D4)(type route))
-    (wire (path B.Cu 200  133111 -101134  132170 -102075)(net /QA)(type route))
-    (wire (path B.Cu 200  133111 -101132  133111 -101134)(net /QA)(type route))
-    (wire (path B.Cu 200  133278 -100965  133111 -101132)(net /QA)(type route))
-    (wire (path B.Cu 200  133278 -77532.2  133278 -100965)(net /QA)(type route))
-    (wire (path B.Cu 200  138653 -72157.9  133278 -77532.2)(net /QA)(type route))
+    (wire (path B.Cu 200  147513 -105441  148734 -104220)(net /D4)(type route))
+    (wire (path B.Cu 200  133121 -106665  133121 -105734)(net /D4)(type route))
+    (wire (path B.Cu 200  133731 -107274  133121 -106665)(net /D4)(type route))
+    (wire (path B.Cu 200  135726 -107274  133731 -107274)(net /D4)(type route))
+    (wire (path B.Cu 200  136755 -106245  135726 -107274)(net /D4)(type route))
+    (wire (path F.Cu 200  147380 -105249  147136 -105005)(net /D4)(type route))
+    (wire (path F.Cu 200  152240 -105249  147380 -105249)(net /D4)(type route))
+    (wire (path F.Cu 200  153269 -104220  152240 -105249)(net /D4)(type route))
+    (wire (path B.Cu 200  147136 -105064  147513 -105441)(net /D4)(type route))
+    (wire (path B.Cu 200  147136 -105005  147136 -105064)(net /D4)(type route))
+    (wire (path B.Cu 200  151414 -105790  135605 -105790)(net /D3)(type route))
+    (wire (path B.Cu 200  152984 -104220  151414 -105790)(net /D3)(type route))
+    (wire (path B.Cu 200  135605 -105790  134710 -106685)(net /D3)(type route))
+    (wire (path B.Cu 200  138792 -106245  138337 -105790)(net /D3)(type route))
+    (wire (path B.Cu 200  139295 -106245  138792 -106245)(net /D3)(type route))
+    (wire (path B.Cu 200  154893 -105276  155578 -104591)(net /D3)(type route))
+    (wire (path B.Cu 200  151928 -105276  154893 -105276)(net /D3)(type route))
+    (wire (path F.Cu 200  157148 -104591  157519 -104220)(net /D3)(type route))
+    (wire (path F.Cu 200  155578 -104591  157148 -104591)(net /D3)(type route))
     (wire (path B.Cu 200  140623 -72157.9  138653 -72157.9)(net /QA)(type route))
+    (wire (path B.Cu 200  133278 -100965  133111 -101132)(net /QA)(type route))
     (wire (path B.Cu 200  141605 -73140  140623 -72157.9)(net /QA)(type route))
-    (wire (path F.Cu 200  118200 -103345  116930 -102075)(net "Net-(U3-QH')")(type route))
-    (wire (path F.Cu 200  118200 -114539  118200 -103345)(net "Net-(U3-QH')")(type route))
-    (wire (path F.Cu 200  119032 -115370  118200 -114539)(net "Net-(U3-QH')")(type route))
-    (wire (path F.Cu 200  128565 -115370  119032 -115370)(net "Net-(U3-QH')")(type route))
-    (wire (path F.Cu 200  129630 -114305  128565 -115370)(net "Net-(U3-QH')")(type route))
-    (wire (path F.Cu 200  143040 -102776  144484 -104220)(net /D1)(type route))
+    (wire (path B.Cu 200  133278 -77532.2  133278 -100965)(net /QA)(type route))
+    (wire (path B.Cu 200  133111 -101132  133111 -101134)(net /QA)(type route))
+    (wire (path B.Cu 200  138653 -72157.9  133278 -77532.2)(net /QA)(type route))
+    (wire (path B.Cu 200  133111 -101134  132170 -102075)(net /QA)(type route))
+    (wire (path B.Cu 200  141605 -73140  141605 -73140)(net /QA)(type route))
+    (wire (path B.Cu 200  136755 -101185  136755 -101635)(net /QA)(type route))
+    (wire (path B.Cu 200  133278 -97708.1  136755 -101185)(net /QA)(type route))
+    (wire (path F.Cu 200  119022 -104128  121515 -101635)(net "Net-(U3-QH')")(type route))
+    (wire (path F.Cu 200  119022 -115831  119022 -104128)(net "Net-(U3-QH')")(type route))
+    (wire (path F.Cu 200  119297 -116106  119022 -115831)(net "Net-(U3-QH')")(type route))
+    (wire (path F.Cu 200  131974 -116106  119297 -116106)(net "Net-(U3-QH')")(type route))
+    (wire (path F.Cu 200  134215 -113865  131974 -116106)(net "Net-(U3-QH')")(type route))
+    (wire (path F.Cu 200  119470 -94455  125070 -100054)(net /D1)(type route))
     (wire (path F.Cu 200  138096 -102776  143040 -102776)(net /D1)(type route))
     (wire (path F.Cu 200  135374 -100054  138096 -102776)(net /D1)(type route))
     (wire (path F.Cu 200  125070 -100054  135374 -100054)(net /D1)(type route))
-    (wire (path F.Cu 200  119470 -94455  125070 -100054)(net /D1)(type route))
+    (wire (path F.Cu 200  143040 -102776  144484 -104220)(net /D1)(type route))
+    (wire (path F.Cu 200  123013 -92973  124055 -94015)(net /D1)(type route))
+    (wire (path F.Cu 200  121042 -92973  123013 -92973)(net /D1)(type route))
+    (wire (path F.Cu 200  120132 -93882.9  121042 -92973)(net /D1)(type route))
+    (wire (path F.Cu 200  120132 -95117.4  120132 -93882.9)(net /D1)(type route))
+    (wire (path F.Cu 200  149019 -104220  144484 -104220)(net /D1)(type route))
+    (wire (path F.Cu 200  137013 -96189.3  140218 -92984.4)(net /QG)(type route))
     (wire (path F.Cu 200  144620 -92984.4  149225 -88380)(net /QG)(type route))
     (wire (path F.Cu 200  140218 -92984.4  144620 -92984.4)(net /QG)(type route))
-    (wire (path F.Cu 200  137013 -96189.3  140218 -92984.4)(net /QG)(type route))
     (wire (path F.Cu 200  123744 -96189.3  137013 -96189.3)(net /QG)(type route))
     (wire (path F.Cu 200  122010 -94455  123744 -96189.3)(net /QG)(type route))
+    (wire (path F.Cu 200  149225 -88380  149225 -88380)(net /QG)(type route))
+    (wire (path F.Cu 200  126595 -95560.9  126595 -94015)(net /QG)(type route))
+    (wire (path F.Cu 200  125967 -96189.3  126595 -95560.9)(net /QG)(type route))
     (wire (path F.Cu 200  124550 -92734.7  124550 -94455)(net /QF)(type route))
     (wire (path F.Cu 200  144145 -73140  124550 -92734.7)(net /QF)(type route))
+    (wire (path F.Cu 200  144145 -73140  144145 -73140)(net /QF)(type route))
+    (wire (path B.Cu 200  127957 -92836.9  125621 -92836.9)(net /QF)(type route))
+    (wire (path B.Cu 200  129135 -94015  127957 -92836.9)(net /QF)(type route))
+    (wire (path F.Cu 200  125621 -92836.9  124550 -92836.9)(net /QF)(type route))
     (wire (path F.Cu 200  133165 -88380  127090 -94455)(net /QE)(type route))
     (wire (path F.Cu 200  139065 -88380  133165 -88380)(net /QE)(type route))
-    (wire (path F.Cu 200  130702 -93383.2  129630 -94455)(net /QD)(type route))
-    (wire (path F.Cu 200  132556 -93383.2  130702 -93383.2)(net /QD)(type route))
-    (wire (path F.Cu 200  133278 -94105.5  132556 -93383.2)(net /QD)(type route))
-    (wire (path F.Cu 200  133278 -94802.3  133278 -94105.5)(net /QD)(type route))
-    (wire (path F.Cu 200  134008 -95531.9  133278 -94802.3)(net /QD)(type route))
+    (wire (path F.Cu 200  130632 -95057.5  131675 -94015)(net /QE)(type route))
+    (wire (path F.Cu 200  128720 -95057.5  130632 -95057.5)(net /QE)(type route))
+    (wire (path F.Cu 200  127865 -94202.3  128720 -95057.5)(net /QE)(type route))
+    (wire (path F.Cu 200  127865 -93680  127865 -94202.3)(net /QE)(type route))
     (wire (path F.Cu 200  135419 -95531.9  134008 -95531.9)(net /QD)(type route))
     (wire (path F.Cu 200  141605 -89346.2  135419 -95531.9)(net /QD)(type route))
+    (wire (path F.Cu 200  133278 -94105.5  132556 -93383.2)(net /QD)(type route))
+    (wire (path F.Cu 200  134008 -95531.9  133278 -94802.3)(net /QD)(type route))
+    (wire (path F.Cu 200  130702 -93383.2  129630 -94455)(net /QD)(type route))
+    (wire (path F.Cu 200  132556 -93383.2  130702 -93383.2)(net /QD)(type route))
+    (wire (path F.Cu 200  133278 -94802.3  133278 -94105.5)(net /QD)(type route))
     (wire (path F.Cu 200  141605 -88380  141605 -89346.2)(net /QD)(type route))
+    (wire (path F.Cu 200  141605 -88380  141605 -88380)(net /QD)(type route))
+    (wire (path F.Cu 200  133643 -95167  133643 -95167)(net /QD)(type route))
+    (wire (path F.Cu 200  133643 -94587.1  133643 -95167)(net /QD)(type route))
+    (wire (path F.Cu 200  134215 -94015  133643 -94587.1)(net /QD)(type route))
     (wire (path F.Cu 200  143854 -91210.7  146685 -88380)(net /QC)(type route))
+    (wire (path F.Cu 200  132170 -94455  133576 -95860.6)(net /QC)(type route))
     (wire (path F.Cu 200  140649 -91210.7  143854 -91210.7)(net /QC)(type route))
     (wire (path F.Cu 200  135999 -95860.6  140649 -91210.7)(net /QC)(type route))
     (wire (path F.Cu 200  133576 -95860.6  135999 -95860.6)(net /QC)(type route))
-    (wire (path F.Cu 200  132170 -94455  133576 -95860.6)(net /QC)(type route))
-    (wire (path F.Cu 200  140219 -84685.7  151765 -73140)(net /QB)(type route))
+    (wire (path F.Cu 200  146685 -88380  146685 -88380)(net /QC)(type route))
+    (wire (path B.Cu 200  136755 -94052  137567 -94864.1)(net /QC)(type route))
+    (wire (path B.Cu 200  136755 -94015  136755 -94052)(net /QC)(type route))
+    (wire (path F.Cu 200  137281 -94578.3  137281 -94578.3)(net /QC)(type route))
+    (wire (path F.Cu 200  137567 -94864.1  137281 -94578.3)(net /QC)(type route))
     (wire (path F.Cu 200  140219 -89057.9  140219 -84685.7)(net /QB)(type route))
     (wire (path F.Cu 200  134822 -94455  140219 -89057.9)(net /QB)(type route))
+    (wire (path F.Cu 200  140219 -84685.7  151765 -73140)(net /QB)(type route))
     (wire (path F.Cu 200  134710 -94455  134822 -94455)(net /QB)(type route))
-    (wire (path F.Cu 400  170475 -98180  171750 -99455)(net VCC)(type route))
-    (wire (path F.Cu 400  164330 -98180  170475 -98180)(net VCC)(type route))
-    (wire (path B.Cu 400  170480 -100725  170480 -104874)(net VCC)(type route))
-    (wire (path B.Cu 400  171750 -99455  170480 -100725)(net VCC)(type route))
-    (wire (path B.Cu 400  159320 -113330  159320 -115350)(net VCC)(type route))
-    (wire (path B.Cu 400  164330 -108320  159320 -113330)(net VCC)(type route))
-    (wire (path B.Cu 400  164330 -98180  164330 -108320)(net VCC)(type route))
-    (wire (path F.Cu 400  148950 -115350  159320 -115350)(net VCC)(type route))
+    (wire (path F.Cu 200  151765 -73140  151765 -73140)(net /QB)(type route))
+    (wire (path F.Cu 200  136760 -92516.9  136760 -92647.1)(net /QB)(type route))
+    (wire (path B.Cu 200  137927 -92647.1  139295 -94015)(net /QB)(type route))
+    (wire (path B.Cu 200  136760 -92647.1  137927 -92647.1)(net /QB)(type route))
     (wire (path F.Cu 400  147640 -116660  148950 -115350)(net VCC)(type route))
-    (wire (path B.Cu 400  159320 -121250  158700 -121870)(net VCC)(type route))
-    (wire (path B.Cu 400  159320 -115350  159320 -121250)(net VCC)(type route))
-    (wire (path F.Cu 400  165200 -121870  158700 -121870)(net VCC)(type route))
-    (wire (path F.Cu 400  137065 -116660  134710 -114305)(net VCC)(type route))
-    (wire (path F.Cu 400  147640 -116660  137065 -116660)(net VCC)(type route))
+    (wire (path F.Cu 400  164330 -98180  170475 -98180)(net VCC)(type route))
+    (wire (path F.Cu 400  148950 -115350  159320 -115350)(net VCC)(type route))
+    (wire (path F.Cu 400  145800 -114820  135225 -114820)(net VCC)(type route))
+    (wire (path F.Cu 400  170475 -98180  171750 -99455)(net VCC)(type route))
+    (wire (path F.Cu 400  147640 -116660  145800 -114820)(net VCC)(type route))
+    (wire (path F.Cu 400  135225 -114820  134710 -114305)(net VCC)(type route))
     (wire (path B.Cu 400  137669 -102075  138984 -100760)(net VCC)(type route))
+    (wire (path B.Cu 400  137610 -114860  138984 -113486)(net VCC)(type route))
     (wire (path B.Cu 400  134710 -102075  137669 -102075)(net VCC)(type route))
-    (wire (path B.Cu 400  137669 -114305  138984 -112990)(net VCC)(type route))
-    (wire (path B.Cu 400  134710 -114305  137669 -114305)(net VCC)(type route))
+    (wire (path B.Cu 400  135265 -114860  137610 -114860)(net VCC)(type route))
+    (wire (path B.Cu 400  159320 -113330  159320 -115350)(net VCC)(type route))
     (wire (path B.Cu 400  132115 -116900  132683 -116332)(net VCC)(type route))
+    (wire (path B.Cu 400  171750 -99455  170480 -100725)(net VCC)(type route))
     (wire (path B.Cu 400  132115 -121875  132115 -116900)(net VCC)(type route))
     (wire (path B.Cu 400  132683 -116332  134710 -114305)(net VCC)(type route))
-    (wire (path B.Cu 200  166460 -125110  165200 -126370)(net /MODE)(type route))
+    (wire (path B.Cu 400  159320 -115350  159320 -121250)(net VCC)(type route))
+    (wire (path B.Cu 400  134710 -102075  130780 -106005)(net VCC)(type route))
+    (wire (path B.Cu 400  164330 -108320  159320 -113330)(net VCC)(type route))
+    (wire (path B.Cu 400  159320 -121250  158700 -121870)(net VCC)(type route))
+    (wire (path B.Cu 400  130780 -115565  132115 -116900)(net VCC)(type route))
+    (wire (path B.Cu 400  170480 -100725  170480 -104874)(net VCC)(type route))
+    (wire (path B.Cu 400  138984 -113486  138984 -112990)(net VCC)(type route))
+    (wire (path B.Cu 400  134710 -114305  135265 -114860)(net VCC)(type route))
+    (wire (path B.Cu 400  130780 -106005  130780 -115565)(net VCC)(type route))
+    (wire (path B.Cu 400  164330 -98180  164330 -108320)(net VCC)(type route))
+    (wire (path B.Cu 400  138984 -113486  139295 -113865)(net VCC)(type route))
+    (wire (path B.Cu 200  160245 -115265  160245 -115350)(net VCC)(type route))
+    (wire (path B.Cu 200  159320 -114340  160245 -115265)(net VCC)(type route))
+    (wire (path F.Cu 200  148565 -116275  148565 -116660)(net VCC)(type route))
+    (wire (path F.Cu 200  148295 -116005  148565 -116275)(net VCC)(type route))
+    (wire (path F.Cu 200  167590 -97556.6  167590 -97320)(net VCC)(type route))
+    (wire (path F.Cu 200  166967 -98180  167590 -97556.6)(net VCC)(type route))
+    (wire (path B.Cu 200  132970 -122538  132970 -122920)(net VCC)(type route))
+    (wire (path B.Cu 200  132115 -121683  132970 -122538)(net VCC)(type route))
+    (wire (path F.Cu 200  159320 -115350  160245 -115350)(net VCC)(type route))
+    (wire (path B.Cu 200  140190 -122920  139470 -122920)(net VCC)(type route))
+    (wire (path B.Cu 200  143560 -119550  140190 -122920)(net VCC)(type route))
+    (wire (path B.Cu 200  139470 -122920  132970 -122920)(net VCC)(type route))
+    (wire (path B.Cu 200  142898 -113221  143569 -112550)(net VCC)(type route))
+    (wire (path B.Cu 200  138984 -113221  142898 -113221)(net VCC)(type route))
+    (wire (path B.Cu 200  157360 -123210  158700 -121870)(net VCC)(type route))
+    (wire (path B.Cu 200  157360 -125630  157360 -123210)(net VCC)(type route))
+    (wire (path F.Cu 200  167590 -98803.4  167590 -101365)(net VCC)(type route))
+    (wire (path F.Cu 200  166967 -98180  167590 -98803.4)(net VCC)(type route))
+    (wire (path B.Cu 200  168006 -101780  167590 -101365)(net VCC)(type route))
+    (wire (path B.Cu 200  170480 -101780  168006 -101780)(net VCC)(type route))
+    (wire (path B.Cu 200  166990 -101965  164330 -101965)(net VCC)(type route))
+    (wire (path B.Cu 200  167590 -101365  166990 -101965)(net VCC)(type route))
+    (wire (path F.Cu 200  143560 -119550  147045 -116065)(net VCC)(type route))
+    (wire (path B.Cu 200  140610 -100320  139295 -101635)(net VCC)(type route))
+    (wire (path B.Cu 200  143569 -100320  140610 -100320)(net VCC)(type route))
+    (wire (path B.Cu 200  139020 -101360  139295 -101635)(net VCC)(type route))
+    (wire (path B.Cu 200  138384 -101360  139020 -101360)(net VCC)(type route))
+    (wire (path F.Cu 400  165200 -121870  158700 -121870)(net /MODE)(type route))
     (wire (path B.Cu 200  166460 -116688  166460 -125110)(net /MODE)(type route))
     (wire (path B.Cu 200  165090 -115319  166460 -116688)(net /MODE)(type route))
-    (wire (path B.Cu 200  144349 -124311  142275 -126385)(net /MODE)(type route))
-    (wire (path B.Cu 200  144349 -117411  144349 -124311)(net /MODE)(type route))
-    (wire (path B.Cu 200  147640 -114120  144349 -117411)(net /MODE)(type route))
-    (wire (path F.Cu 200  165200 -126370  158700 -126370)(net /MODE)(type route))
+    (wire (path B.Cu 200  166460 -125110  165200 -126370)(net /MODE)(type route))
+    (wire (path B.Cu 200  165090 -115319  165615 -114840)(net /MODE)(type route))
+    (wire (path B.Cu 200  163625 -120645  163150 -121120)(net /MODE)(type route))
+    (wire (path B.Cu 200  166460 -120645  163625 -120645)(net /MODE)(type route))
+    (wire (path F.Cu 200  162400 -121870  163150 -121120)(net /MODE)(type route))
+    (wire (path B.Cu 200  144108 -113782  139470 -118420)(net /MODE)(type route))
+    (wire (path B.Cu 200  148227 -113782  144108 -113782)(net /MODE)(type route))
+    (wire (path B.Cu 200  148565 -114120  148227 -113782)(net /MODE)(type route))
+    (wire (path B.Cu 200  139470 -118420  132970 -118420)(net /MODE)(type route))
+    (wire (path F.Cu 200  142170 -121120  147200 -121120)(net /MODE)(type route))
+    (wire (path F.Cu 200  139470 -118420  142170 -121120)(net /MODE)(type route))
+    (wire (path B.Cu 200  164833 -126737  165200 -126370)(net /MODE)(type route))
+    (wire (path B.Cu 200  152817 -126737  164833 -126737)(net /MODE)(type route))
+    (wire (path B.Cu 200  147200 -121120  152817 -126737)(net /MODE)(type route))
+    (wire (path F.Cu 200  164644 -111702  164365 -111980)(net /SRCLK)(type route))
+    (wire (path F.Cu 200  147928 -110330  147640 -110618)(net /SRCLK)(type route))
+    (wire (path F.Cu 200  156160 -110330  147928 -110330)(net /SRCLK)(type route))
+    (wire (path F.Cu 200  164365 -111980  157810 -111980)(net /SRCLK)(type route))
+    (wire (path F.Cu 200  131780 -110510  128360 -107090)(net /SRCLK)(type route))
+    (wire (path F.Cu 200  147532 -110510  131780 -110510)(net /SRCLK)(type route))
+    (wire (path F.Cu 200  147640 -110618  147532 -110510)(net /SRCLK)(type route))
+    (wire (path F.Cu 200  157810 -111980  156160 -110330)(net /SRCLK)(type route))
+    (wire (path F.Cu 200  128360 -106300  126440 -104380)(net /SRCLK)(type route))
+    (wire (path F.Cu 200  124315 -104380  122010 -102075)(net /SRCLK)(type route))
+    (wire (path F.Cu 200  165705 -111870  165536 -111702)(net /SRCLK)(type route))
+    (wire (path F.Cu 200  165999 -111870  165705 -111870)(net /SRCLK)(type route))
+    (wire (path F.Cu 200  147640 -110618  147640 -111580)(net /SRCLK)(type route))
+    (wire (path F.Cu 200  165536 -111702  164644 -111702)(net /SRCLK)(type route))
+    (wire (path F.Cu 200  126440 -104380  124315 -104380)(net /SRCLK)(type route))
+    (wire (path F.Cu 200  128360 -107090  128360 -106300)(net /SRCLK)(type route))
+    (wire (path F.Cu 200  167630 -110239  165999 -111870)(net /SRCLK)(type route))
     (wire (path B.Cu 200  120974 -113269  122010 -114305)(net /SRCLK)(type route))
     (wire (path B.Cu 200  120974 -103111  120974 -113269)(net /SRCLK)(type route))
     (wire (path B.Cu 200  122010 -102075  120974 -103111)(net /SRCLK)(type route))
-    (wire (path F.Cu 200  147640 -110618  147640 -111580)(net /SRCLK)(type route))
-    (wire (path F.Cu 200  124315 -104380  122010 -102075)(net /SRCLK)(type route))
-    (wire (path F.Cu 200  126305 -104380  124315 -104380)(net /SRCLK)(type route))
-    (wire (path F.Cu 200  128360 -106436  126305 -104380)(net /SRCLK)(type route))
-    (wire (path F.Cu 200  128360 -106902  128360 -106436)(net /SRCLK)(type route))
-    (wire (path F.Cu 200  132076 -110618  128360 -106902)(net /SRCLK)(type route))
-    (wire (path F.Cu 200  147640 -110618  132076 -110618)(net /SRCLK)(type route))
-    (wire (path F.Cu 200  131606 -104051  129630 -102075)(net /DATA)(type route))
-    (wire (path F.Cu 200  142651 -104051  131606 -104051)(net /DATA)(type route))
-    (wire (path F.Cu 200  147640 -109040  142651 -104051)(net /DATA)(type route))
-    (wire (path F.Cu 200  156459 -112779  155260 -111580)(net /SRCLR)(type route))
-    (wire (path F.Cu 200  165090 -112779  156459 -112779)(net /SRCLR)(type route))
-    (wire (path F.Cu 200  120877 -112898  119470 -114305)(net /SRCLR)(type route))
-    (wire (path F.Cu 200  137140 -112898  120877 -112898)(net /SRCLR)(type route))
-    (wire (path F.Cu 200  138284 -114042  137140 -112898)(net /SRCLR)(type route))
-    (wire (path F.Cu 200  139590 -114042  138284 -114042)(net /SRCLR)(type route))
+    (wire (path F.Cu 200  167630 -110239  168155 -109760)(net /SRCLK)(type route))
+    (wire (path B.Cu 200  125539 -100579  126595 -101635)(net /SRCLK)(type route))
+    (wire (path B.Cu 200  123525 -100579  125539 -100579)(net /SRCLK)(type route))
+    (wire (path B.Cu 200  122950 -101153  123525 -100579)(net /SRCLK)(type route))
+    (wire (path B.Cu 200  122950 -101700  122950 -101153)(net /SRCLK)(type route))
+    (wire (path B.Cu 200  121763 -102887  122950 -101700)(net /SRCLK)(type route))
+    (wire (path B.Cu 200  121198 -102887  121763 -102887)(net /SRCLK)(type route))
+    (wire (path B.Cu 200  120483 -113327  120974 -112836)(net /SRCLK)(type route))
+    (wire (path B.Cu 200  120483 -114341  120483 -113327)(net /SRCLK)(type route))
+    (wire (path B.Cu 200  121036 -114894  120483 -114341)(net /SRCLK)(type route))
+    (wire (path B.Cu 200  125566 -114894  121036 -114894)(net /SRCLK)(type route))
+    (wire (path B.Cu 200  126595 -113865  125566 -114894)(net /SRCLK)(type route))
+    (wire (path F.Cu 200  126595 -104225  126440 -104380)(net /SRCLK)(type route))
+    (wire (path F.Cu 200  126595 -101635  126595 -104225)(net /SRCLK)(type route))
+    (wire (path F.Cu 200  149815 -110330  148565 -111580)(net /SRCLK)(type route))
+    (wire (path F.Cu 200  142780 -104645  131008 -104645)(net /DATA)(type route))
+    (wire (path F.Cu 200  147565 -109430  142780 -104645)(net /DATA)(type route))
+    (wire (path F.Cu 200  148175 -109430  147565 -109430)(net /DATA)(type route))
+    (wire (path F.Cu 200  148565 -109040  148175 -109430)(net /DATA)(type route))
+    (wire (path B.Cu 200  131205 -104645  131008 -104645)(net /DATA)(type route))
+    (wire (path B.Cu 200  134215 -101635  131205 -104645)(net /DATA)(type route))
+    (wire (path F.Cu 200  165615 -110299  165615 -109760)(net /DATA)(type route))
+    (wire (path F.Cu 200  165337 -110577  165615 -110299)(net /DATA)(type route))
+    (wire (path F.Cu 200  162700 -110577  165337 -110577)(net /DATA)(type route))
+    (wire (path F.Cu 200  160114 -107991  162700 -110577)(net /DATA)(type route))
+    (wire (path F.Cu 200  149614 -107991  160114 -107991)(net /DATA)(type route))
+    (wire (path F.Cu 200  148565 -109040  149614 -107991)(net /DATA)(type route))
+    (wire (path F.Cu 200  139590 -114042  137722 -114042)(net /SRCLR)(type route))
     (wire (path F.Cu 200  141023 -112609  139590 -114042)(net /SRCLR)(type route))
+    (wire (path F.Cu 200  137722 -114042  136578 -112898)(net /SRCLR)(type route))
     (wire (path F.Cu 200  154231 -112609  141023 -112609)(net /SRCLR)(type route))
+    (wire (path F.Cu 200  165090 -112779  156459 -112779)(net /SRCLR)(type route))
     (wire (path F.Cu 200  155260 -111580  154231 -112609)(net /SRCLR)(type route))
+    (wire (path F.Cu 200  156459 -112779  155260 -111580)(net /SRCLR)(type route))
+    (wire (path F.Cu 200  120877 -112898  119470 -114305)(net /SRCLR)(type route))
+    (wire (path F.Cu 200  136578 -112898  120877 -112898)(net /SRCLR)(type route))
+    (wire (path B.Cu 200  119470 -114305  119470 -114303)(net /SRCLR)(type route))
     (wire (path B.Cu 200  118441 -103104  119470 -102075)(net /SRCLR)(type route))
     (wire (path B.Cu 200  118441 -113274  118441 -103104)(net /SRCLR)(type route))
     (wire (path B.Cu 200  119470 -114303  118441 -113274)(net /SRCLR)(type route))
-    (wire (path B.Cu 200  119470 -114305  119470 -114303)(net /SRCLR)(type route))
-    (wire (path F.Cu 200  166531 -113878  156326 -113878)(net /RCLK)(type route))
-    (wire (path F.Cu 200  167630 -112779  166531 -113878)(net /RCLK)(type route))
-    (wire (path F.Cu 200  156083 -114120  156326 -113878)(net /RCLK)(type route))
-    (wire (path F.Cu 200  155260 -114120  156083 -114120)(net /RCLK)(type route))
-    (wire (path F.Cu 200  156326 -113696  156326 -113878)(net /RCLK)(type route))
-    (wire (path F.Cu 200  155719 -113089  156326 -113696)(net /RCLK)(type route))
-    (wire (path F.Cu 200  141170 -113089  155719 -113089)(net /RCLK)(type route))
-    (wire (path F.Cu 200  139889 -114371  141170 -113089)(net /RCLK)(type route))
-    (wire (path F.Cu 200  137506 -114371  139889 -114371)(net /RCLK)(type route))
-    (wire (path F.Cu 200  136403 -113267  137506 -114371)(net /RCLK)(type route))
-    (wire (path F.Cu 200  125588 -113267  136403 -113267)(net /RCLK)(type route))
-    (wire (path F.Cu 200  124550 -114305  125588 -113267)(net /RCLK)(type route))
+    (wire (path F.Cu 200  165090 -112779  165615 -112300)(net /SRCLR)(type route))
+    (wire (path F.Cu 200  124055 -112935  124055 -113865)(net /SRCLR)(type route))
+    (wire (path F.Cu 200  124018 -112898  124055 -112935)(net /SRCLR)(type route))
+    (wire (path B.Cu 200  119698 -114304  119893 -114500)(net /SRCLR)(type route))
+    (wire (path B.Cu 200  119470 -114304  119698 -114304)(net /SRCLR)(type route))
+    (wire (path F.Cu 200  119893 -114475  119596 -114178)(net /SRCLR)(type route))
+    (wire (path F.Cu 200  119893 -114500  119893 -114475)(net /SRCLR)(type route))
+    (wire (path F.Cu 200  156185 -111854  156185 -111580)(net /SRCLR)(type route))
+    (wire (path F.Cu 200  155860 -112180  156185 -111854)(net /SRCLR)(type route))
+    (wire (path F.Cu 200  119704 -101991  119704 -102222)(net /SRCLR)(type route))
+    (wire (path F.Cu 200  121140 -100555  119704 -101991)(net /SRCLR)(type route))
+    (wire (path F.Cu 200  122975 -100555  121140 -100555)(net /SRCLR)(type route))
+    (wire (path F.Cu 200  124055 -101635  122975 -100555)(net /SRCLR)(type route))
+    (wire (path B.Cu 200  119617 -102222  119470 -102075)(net /SRCLR)(type route))
+    (wire (path B.Cu 200  119704 -102222  119617 -102222)(net /SRCLR)(type route))
+    (wire (path F.Cu 200  125588 -113267  124550 -114305)(net /RCLK)(type route))
+    (wire (path F.Cu 200  137506 -114371  136403 -113267)(net /RCLK)(type route))
+    (wire (path F.Cu 200  164011 -110239  161353 -107580)(net /RCLK)(type route))
+    (wire (path F.Cu 200  149100 -107580  147640 -109040)(net /RCLK)(type route))
+    (wire (path F.Cu 200  136403 -113267  125588 -113267)(net /RCLK)(type route))
+    (wire (path F.Cu 200  141324 -112936  139889 -114371)(net /RCLK)(type route))
+    (wire (path F.Cu 200  154076 -112936  141324 -112936)(net /RCLK)(type route))
+    (wire (path F.Cu 200  129630 -114305  129630 -114840)(net /RCLK)(type route))
+    (wire (path F.Cu 200  166289 -114120  155260 -114120)(net /RCLK)(type route))
+    (wire (path F.Cu 200  161353 -107580  149100 -107580)(net /RCLK)(type route))
+    (wire (path F.Cu 200  128740 -115730  119392 -115730)(net /RCLK)(type route))
+    (wire (path F.Cu 200  147640 -109040  142651 -104051)(net /RCLK)(type route))
+    (wire (path F.Cu 200  155260 -114120  154076 -112936)(net /RCLK)(type route))
+    (wire (path F.Cu 200  139889 -114371  137506 -114371)(net /RCLK)(type route))
+    (wire (path F.Cu 200  131606 -104051  129630 -102075)(net /RCLK)(type route))
+    (wire (path F.Cu 200  129630 -114840  128740 -115730)(net /RCLK)(type route))
+    (wire (path F.Cu 200  142651 -104051  131606 -104051)(net /RCLK)(type route))
+    (wire (path F.Cu 200  167630 -112779  166289 -114120)(net /RCLK)(type route))
+    (wire (path F.Cu 200  165090 -110239  164011 -110239)(net /RCLK)(type route))
     (wire (path B.Cu 200  123518 -113273  124550 -114305)(net /RCLK)(type route))
     (wire (path B.Cu 200  123518 -103107  123518 -113273)(net /RCLK)(type route))
     (wire (path B.Cu 200  124550 -102075  123518 -103107)(net /RCLK)(type route))
+    (wire (path F.Cu 200  167630 -112779  168155 -112300)(net /RCLK)(type route))
+    (wire (path F.Cu 200  129630 -102075  129135 -101635)(net /RCLK)(type route))
+    (wire (path F.Cu 200  129630 -114305  129135 -113865  129135 -113267)(net /RCLK)(type route))
+    (wire (path B.Cu 200  128106 -102664  123961 -102664)(net /RCLK)(type route))
+    (wire (path B.Cu 200  129135 -101635  128106 -102664)(net /RCLK)(type route))
+    (wire (path B.Cu 200  128106 -112836  123518 -112836)(net /RCLK)(type route))
+    (wire (path B.Cu 200  129135 -113865  128106 -112836)(net /RCLK)(type route))
+    (wire (path F.Cu 200  158700 -126370  157220 -127850)(net /RST)(type route))
+    (wire (path F.Cu 200  165200 -126370  158700 -126370)(net /RST)(type route))
+    (wire (path F.Cu 200  127880 -127810  140850 -127810)(net /RST)(type route))
     (wire (path F.Cu 200  166289 -116660  155260 -116660)(net /RST)(type route))
+    (wire (path F.Cu 200  157220 -127850  143740 -127850)(net /RST)(type route))
     (wire (path F.Cu 200  167630 -115319  166289 -116660)(net /RST)(type route))
+    (wire (path F.Cu 200  140850 -127810  142275 -126385)(net /RST)(type route))
+    (wire (path F.Cu 200  143740 -127850  142275 -126385)(net /RST)(type route))
+    (wire (path F.Cu 200  126440 -126370  127880 -127810)(net /RST)(type route))
     (wire (path B.Cu 200  153200 -118720  153200 -121870)(net /RST)(type route))
+    (wire (path B.Cu 200  144349 -117411  144349 -124311)(net /RST)(type route))
+    (wire (path B.Cu 200  147640 -114120  144349 -117411)(net /RST)(type route))
+    (wire (path B.Cu 200  144349 -124311  142275 -126385)(net /RST)(type route))
     (wire (path B.Cu 200  155260 -116660  153200 -118720)(net /RST)(type route))
-    (wire (path F.Cu 200  153200 -121870  146700 -121870)(net /RST)(type route))
-    (wire (path F.Cu 200  142280 -121870  142275 -121875)(net /RST)(type route))
-    (wire (path F.Cu 200  146700 -121870  142280 -121870)(net /RST)(type route))
-    (wire (path F.Cu 200  141242 -120842  142275 -121875)(net /RST)(type route))
-    (wire (path F.Cu 200  127458 -120842  141242 -120842)(net /RST)(type route))
-    (wire (path F.Cu 200  126440 -121860  127458 -120842)(net /RST)(type route))
+    (wire (path F.Cu 200  167630 -115319  168155 -114840)(net /RST)(type route))
+    (wire (path B.Cu 200  156185 -116660  155260 -116660)(net /RST)(type route))
+    (wire (path B.Cu 200  151526 -118621  144349 -118621)(net /RST)(type route))
+    (wire (path B.Cu 200  153200 -120295  151526 -118621)(net /RST)(type route))
+    (wire (path B.Cu 200  145033 -123463  147200 -125630)(net /RST)(type route))
+    (wire (path B.Cu 200  144349 -123463  145033 -123463)(net /RST)(type route))
+    (wire (path F.Cu 200  162410 -126370  163150 -125630)(net /RST)(type route))
+    (wire (path F.Cu 200  126440 -124450  126440 -126370)(net /RST)(type route))
+    (wire (path F.Cu 200  127970 -122920  126440 -124450)(net /RST)(type route))
+    (wire (path B.Cu 200  121470 -122920  127970 -122920)(net /RST)(type route))
+    (wire (path F.Cu 200  147200 -125630  147200 -127850)(net /RST)(type route))
+    (wire (path F.Cu 200  146700 -121870  142280 -121870)(net GND)(type route))
+    (wire (path F.Cu 200  126440 -121860  127458 -120842)(net GND)(type route))
+    (wire (path F.Cu 200  142280 -121870  142275 -121875)(net GND)(type route))
+    (wire (path F.Cu 200  141242 -120842  142275 -121875)(net GND)(type route))
+    (wire (path F.Cu 200  153200 -121870  146700 -121870)(net GND)(type route))
+    (wire (path F.Cu 200  127458 -120842  141242 -120842)(net GND)(type route))
+    (via "Via[0-1]_600:300_um"  147136 -105005 (net /D4)(type route))
+    (via "Via[0-1]_600:300_um"  155578 -104591 (net /D3)(type route))
+    (via "Via[0-1]_600:300_um"  125621 -92836.9 (net /QF)(type route))
+    (via "Via[0-1]_600:300_um"  137567 -94864.1 (net /QC)(type route))
+    (via "Via[0-1]_600:300_um"  136760 -92647.1 (net /QB)(type route))
+    (via "Via[0-1]_600:300_um"  131008 -104645 (net /DATA)(type route))
+    (via "Via[0-1]_600:300_um"  119893 -114500 (net /SRCLR)(type route))
+    (via "Via[0-1]_600:300_um"  119704 -102222 (net /SRCLR)(type route))
+    (via "Via[0-1]_600:300_um"  124406 -104962 (net GND)(type route))
   )
 )

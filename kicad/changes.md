@@ -1,6 +1,10 @@
 # Change log
 This file keeps track of changes/updates on schematic and pcb design
 
+__v0.1.60:__
+- compact board redesign 54 x 60
+- Eliminated screw hole mountings
+
 __v0.1.52:__
 - Added ground stitching, (was optional, mostly for aspect) also removed some empty copper zones
 

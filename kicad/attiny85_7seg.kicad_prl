@@ -53,7 +53,7 @@
       "board_outline_area",
       "ly_points"
     ],
-    "visible_layers": "ffffffff_ffffffff_ffffffff_ffffffff",
+    "visible_layers": "ffffffff_ffffffff_fffffff7_ffffffff",
     "zone_display_mode": 0
   },
   "git": {
@@ -101,7 +101,7 @@
       103,
       74,
       103,
-      42
+      103
     ],
     "custom_group_rules": [],
     "expanded_rows": [],
@@ -118,7 +118,20 @@
   },
   "open_jobsets": [],
   "project": {
-    "files": []
+    "files": [
+      {
+        "name": "attiny85_7seg.kicad_pcb",
+        "open": true,
+        "window": {
+          "display": 0,
+          "maximized": true,
+          "pos_x": 225,
+          "pos_y": 77,
+          "size_x": 1470,
+          "size_y": 956
+        }
+      }
+    ]
   },
   "schematic": {
     "hierarchy_collapsed": [],
