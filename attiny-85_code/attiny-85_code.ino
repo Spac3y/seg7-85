@@ -1,8 +1,15 @@
+// DIGISPARK
 #define DATA_PIN 0   // PB0 - SER   (DS)
-#define CLOCK_PIN 1  // PB1 - SRCLK (SHCP)
-#define RESET_PIN 2  // PB2 - SRCLR (MR)
+#define CLOCK_PIN 2  // PB1 - SRCLK (SHCP)
+#define RESET_PIN 4  // PB2 - SRCLR (MR)
 #define LATCH_PIN 3  // PB3 - RCLK  (STCP)
-#define MODE_PIN 4   // PB4 - CHANGE MODE
+
+// PCB Version
+// #define DATA_PIN 0   // PB0 - SER   (DS)
+// #define CLOCK_PIN 1  // PB1 - SRCLK (SHCP)
+// #define RESET_PIN 2  // PB2 - SRCLR (MR)
+// #define LATCH_PIN 3  // PB3 - RCLK  (STCP)
+// #define MODE_PIN 4   // PB4 - CHANGE MODE
 
 #define PAUSE 4
 
@@ -121,20 +128,20 @@ ISR(TIMER1_COMPA_vect) {
   }
 }
 
-ISR(PCINT0_vect) {
-  if (PINB & (1 << MODE_PIN)) {
-    unsigned long now = millis();
-    if (now - lastToggle > 50) {
-      mode = !mode;
-      ind = 0;
-      for (uint8_t i = 0; i < 4; i++) buffer[i] = ' ';
-      for (uint8_t i = 0; i < 4; i++) buffer[i] = '----';
-      for (uint8_t i = 0; i < 4; i++) buffer[i] = ' ';
-      pauseTicksRemaining = PAUSE;
-    }
-    lastToggle = now;
-  }
-}
+// ISR(PCINT0_vect) {
+//   if (PINB & (1 << MODE_PIN)) {
+//     unsigned long now = millis();
+//     if (now - lastToggle > 50) {
+//       mode = !mode;
+//       ind = 0;
+//       for (uint8_t i = 0; i < 4; i++) buffer[i] = ' ';
+//       for (uint8_t i = 0; i < 4; i++) buffer[i] = '----';
+//       for (uint8_t i = 0; i < 4; i++) buffer[i] = ' ';
+//       pauseTicksRemaining = PAUSE;
+//     }
+//     lastToggle = now;
+//   }
+// }
 
 void transition() {
   const unsigned refreshDelay = 60;   // ms each rotation step stays visible
@@ -159,7 +166,7 @@ void setup() {
   pinMode(CLOCK_PIN, OUTPUT);
   pinMode(LATCH_PIN, OUTPUT);
   pinMode(RESET_PIN, OUTPUT);
-  pinMode(MODE_PIN, INPUT);
+  // pinMode(MODE_PIN, INPUT);
 
   resetShiftRegister();
 
