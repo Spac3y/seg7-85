@@ -154,7 +154,7 @@ void transition() {
         writeShiftRegister(data, j);
         delay(1);
       }
-      writeShiftRegister(0, 3);   // blank digit 3 so it doesn't stay lit during the wait
+      writeShiftRegister(0x00, 3);   // blank digit 3 so it doesn't stay lit during the wait
       delay(refreshDelay);
     }
   }
